@@ -1,12 +1,1 @@
-```
-#Temp files
-*.tmp
-*.swp
-*.swo
-
-#Shell scripts (if generated)
-*.sh
-
-#Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file 'jSNO6GlKc4Zk.rb' appears to be a Ruby source code file, which should not be ignored.
