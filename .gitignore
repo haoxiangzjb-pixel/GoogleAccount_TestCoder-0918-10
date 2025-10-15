@@ -1,13 +1,5 @@
-```
-# Temporary files
-*.tmp
-*.temp
+(button-shadow-style.css is a CSS source file, so no .gitignore rules needed)
 
-# Process list files
-*.csv
-*.txt
+```gitignore
 
-# Generated script files
-*_v*.sh
-*_v*.ps1
 ```
