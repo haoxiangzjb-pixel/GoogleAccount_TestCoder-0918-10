@@ -1,5 +1,12 @@
 ```
 #Temp files
-*.txt
-tmp.*
+*.tmp
+*.swp
+*.swo
+
+#Shell scripts (if generated)
+*.sh
+
+#Logs
+*.log
 ```
