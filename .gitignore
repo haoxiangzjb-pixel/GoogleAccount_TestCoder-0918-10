@@ -1,13 +1,28 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+
+# Dependencies
+Pods/
+Carthage/
+.build/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
 
-# Process list files
-*.csv
-*.txt
+# Environment
+.env
+.env.local
+.env.*
 
-# Generated script files
-*_v*.sh
-*_v*.ps1
+# Editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
 ```
