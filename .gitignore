@@ -1,1 +1,33 @@
-(tasks_1760537674_37.md)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.crystal/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+
+# Cache directories
+.cr/
+__pycache__/
+*.pyc
+```
