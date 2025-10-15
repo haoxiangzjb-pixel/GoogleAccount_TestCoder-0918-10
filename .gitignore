@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_5066.php` is a PHP source code file that should be tracked in version control.
+```
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+
+# System files
+.DS_Store
+Thumbs.db
+```
