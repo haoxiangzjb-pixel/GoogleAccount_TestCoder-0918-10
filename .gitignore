@@ -1,10 +1,4 @@
 ```
-# Puppet-specific ignores
-*.pp.bak
-*.pp~
-*.rb.bak
-*.rb~
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -18,18 +12,26 @@ __pycache__/
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -39,18 +41,10 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Coverage and testing
-.coverage
+# Coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
+.coverage
 
 # Compressed files
 *.zip
