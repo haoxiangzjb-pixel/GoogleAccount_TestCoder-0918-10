@@ -1,14 +1,15 @@
 ```
+# Output files
+output_*.txt
+
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
+*.out
 *.exe
-
-# Dependencies
-build/
-dist/
+*.dll
+*.so
+*.a
 
 # Logs and temp files
 *.log
@@ -23,4 +24,34 @@ dist/
 .env
 .env.local
 *.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
