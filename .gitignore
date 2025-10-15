@@ -1,36 +1,74 @@
 ```
-# Elixir specific
-*.beam
-*.ez
-.erl_history
-.eunit
-.rebar
-.rebar3
-_build/
-deps/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+pip-wheel-metadata/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
-log/
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 .coverage
-.coverage/
 coverage/
+htmlcov/
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
 
-# OS
-.DS_Store
-Thumbs.db
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
+
+# Distribution / packaging
+.Python
+*.so
+.Python
+*.pyc
+.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+*.so
+__pycache__/
+*$py.class
+*$pyc.class
+*$pyo.class
+*$pyd.class
+*$so.class
+*$egg-info/
+.egg-info/
+dist/
+build/
+*.egg-info/
+*.egg
+*.tar.gz
+*.whl
 ```
