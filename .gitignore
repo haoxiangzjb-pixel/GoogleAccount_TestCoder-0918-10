@@ -1,24 +1,50 @@
 ```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
 
-# MATLAB specific
-*.mat
-*.fig
-*.m~
-*~
-```
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-Wait, let me reconsider this. The added files are just `.m` files (MATLAB files), which are source code files. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-The files 'f62nw77vlk.m' and 'solve_linear_system.m' are both source code files (MATLAB), so no .gitignore rules are needed.
+# Environment
+.env
+.env.local
+*.env.*
 
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+
+# PHP specific
+*.php~
+*.php.bak
+
+# MySQL related
+*.sql
+*.dump
+*.backup
 ```
