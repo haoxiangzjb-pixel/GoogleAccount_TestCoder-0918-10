@@ -1,4 +1,27 @@
 ```
-# Generated from file changes
-*.thrift
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Django
+*.sqlite3
+*.sqlite3-journal
+
+# Dependencies
+.venv/
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 ```
