@@ -1,11 +1,4 @@
 ```
-# R build artifacts
-*.pdf
-*.png
-
-# Dependencies
-Rplots.pdf
-
-# Temp files
-*.tmp
+# GraphQL schema files
+*.graphql
 ```
