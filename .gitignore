@@ -1,21 +1,27 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Ruby specific
+*.rb~
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Logs
+# Dependencies
+vendor/bundle/
+.bundle/
+.ruby-version
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
@@ -23,18 +29,20 @@ env/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-.coverage
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
+.coverage
 
-# Python cache
-.pytest_cache/
+# Cache directories
+__pycache__/
 .mypy_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+.pytest_cache/
 ```
