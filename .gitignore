@@ -1,4 +1,21 @@
 ```
-# Generated from file changes
-*.thrift
+# Compiled files
+*.class
+
+# Dependencies
+target/
+.libs/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
