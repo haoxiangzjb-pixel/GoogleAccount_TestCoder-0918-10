@@ -1,18 +1,22 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-target/
-.libs/
+.julia/
+*.jl.cov
+*.jl.log
+
+# Editors
+.vim/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
