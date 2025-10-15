@@ -1,1 +1,36 @@
-Nothing to output - the added file 'print_numbers.go' is a source code file and should not be ignored.
+```
+# Elixir specific
+*.beam
+*.ez
+.erl_history
+.eunit
+.rebar
+.rebar3
+_build/
+deps/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+log/
+
+# Coverage
+.coverage
+.coverage/
+coverage/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
