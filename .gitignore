@@ -1,11 +1,39 @@
 ```
-# R build artifacts
-*.pdf
-*.png
-
-# Dependencies
-Rplots.pdf
+# Build system
+*.mk
+Makefile_*.mk
 
 # Temp files
 *.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
