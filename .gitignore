@@ -1,1 +1,13 @@
-(empty)
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Process list files
+*.csv
+*.txt
+
+# Generated script files
+*_v*.sh
+*_v*.ps1
+```
