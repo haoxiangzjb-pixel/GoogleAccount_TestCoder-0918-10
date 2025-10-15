@@ -1,4 +1,11 @@
 ```
-__pycache__/
-*.pyc
+# Compiled files
+*.m
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
