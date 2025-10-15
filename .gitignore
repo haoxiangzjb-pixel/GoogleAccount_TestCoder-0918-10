@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file 'jSNO6GlKc4Zk.rb' appears to be a Ruby source code file, which should not be ignored.
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfbackup
+.terraform/
+.terraform.lock.hcl
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
