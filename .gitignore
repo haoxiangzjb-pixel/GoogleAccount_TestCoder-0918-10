@@ -1,8 +1,5 @@
-```
-# Temporary files
-*.tmp
-temp_*
+(button-style-4729.css is a source file, so no ignores needed)
 
-# XML files (if generated)
-*.xml
+```text
+
 ```
