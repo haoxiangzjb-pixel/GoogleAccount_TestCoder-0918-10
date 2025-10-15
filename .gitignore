@@ -1,65 +1,26 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.rs.bk
-target/
+*.o
+*.obj
+*.mod
+*.exe
+*.out
 
 # Dependencies
-Cargo.lock
-*.toml.bk
+build/
+dist/
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-__pycache__/
-*.so
-.Python
-env.bak/
-venv.bak/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Rust specific
-Cargo.lock
-target/
-*.rs.bk
-*.tmp
-
-# JSON temp files
-*.json.bk
-*.tmp
+# Environment
+.env
+.env.local
+*.env.*
 ```
