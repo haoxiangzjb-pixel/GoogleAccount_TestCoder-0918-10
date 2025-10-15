@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes. The added file `mongo_insert_script.py` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.blif
+*.eblif
+*.asc
+*.bin
+*.hex
+*.out
+*.obj
+*.o
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Simulation and synthesis tools
+*.fst
+*.lxt
+*.lx2
+*.lxt2
+*.trn
+*.sim
+*.vlog
+*.sdf
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```

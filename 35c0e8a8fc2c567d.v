@@ -1,0 +1,28 @@
+// 4-bit Adder Verilog Module
+// This module adds two 4-bit numbers along with a carry-in bit
+// and produces a 4-bit sum and a carry-out bit.
+
+module four_bit_adder (
+    input [3:0] a,        // First 4-bit operand
+    input [3:0] b,        // Second 4-bit operand
+    input cin,            // Carry-in
+    output [3:0] sum,     // 4-bit sum output
+    output cout           // Carry-out
+);
+
+    // Internal wire for carry propagation
+    wire c1, c2, c3;
+    
+    // Full adder for bit 0
+    assign {c1, sum[0]} = a[0] + b[0] + cin;
+    
+    // Full adder for bit 1
+    assign {c2, sum[1]} = a[1] + b[1] + c1;
+    
+    // Full adder for bit 2
+    assign {c3, sum[2]} = a[2] + b[2] + c2;
+    
+    // Full adder for bit 3
+    assign {cout, sum[3]} = a[3] + b[3] + c3;
+
+endmodule
