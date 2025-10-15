@@ -1,1 +1,50 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_5066.php` is a PHP source code file that should be tracked in version control.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / build artifacts
+dist/
+build/
+*.egg-info/
+*.so
+*.dylib
+*.dll
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# MyPy cache
+.mypy_cache/
+```
