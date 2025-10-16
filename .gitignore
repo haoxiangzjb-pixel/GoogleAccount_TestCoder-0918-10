@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored in this case, as only a single Elixir source file (.ex) was added without any build artifacts, dependencies, or temporary files.
