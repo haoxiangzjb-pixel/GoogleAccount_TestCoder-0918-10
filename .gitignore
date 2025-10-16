@@ -1,48 +1,11 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
+# PowerShell script files
+*.ps1
 
-# Generated macro files
-macro_*.vba
-
-# Python build artifacts (if any Python code present)
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
 *.temp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-
-# Distribution files
-dist/
-build/
-*.egg-info/
+# Logs
+*.log
 ```
