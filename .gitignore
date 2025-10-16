@@ -1,4 +1,15 @@
 ```
-# Shader files
-*.fs
+# Package files
+*.deb
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
 ```
