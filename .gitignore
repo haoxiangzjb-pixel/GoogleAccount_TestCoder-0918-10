@@ -1,14 +1,11 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
-*.out
+*.plc
+*.plx
 
 # Dependencies
-build/
-dist/
+cpan/
+local/
 
 # Logs and temp files
 *.log
@@ -23,4 +20,13 @@ dist/
 .env
 .env.local
 *.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
