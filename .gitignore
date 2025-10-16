@@ -1,22 +1,7 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# GraphQL schema files are typically generated or intermediate
+*.graphql
 
-# Dependencies
-ebin/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Erlang-specific
-.erlang.cookie
+# If these are generated schema files, ignore them
+schema.graphql
 ```
