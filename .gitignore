@@ -1,17 +1,42 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Haskell specific
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.prof
+*.aux
+*.hp
+*.eventlog
+.stack-work/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+.env.
+
+# System files
+.DS_Store
+Thumbs.db
 ```
