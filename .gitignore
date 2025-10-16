@@ -1,6 +1,6 @@
-```bash
-# Shell scripts that might be temporary
-*.sh
+```
+# Compiled files
+*.cr
 
 # Logs and temp files
 *.log
@@ -10,7 +10,7 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
