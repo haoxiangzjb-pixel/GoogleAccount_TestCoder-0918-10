@@ -1,50 +1,28 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
+dist/
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+.pub/
+.packages
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editor
 .vscode/
 .idea/
-*.pyc
-*.pyo
-*.pyd
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / build artifacts
-dist/
-build/
-*.egg-info/
-*.so
-*.dylib
-*.dll
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# MyPy cache
-.mypy_cache/
 ```
