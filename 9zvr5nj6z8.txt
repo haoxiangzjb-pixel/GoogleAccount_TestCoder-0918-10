@@ -1,0 +1,3 @@
+https://httpbin.org/html: No title found
+https://example.com: Example Domain
+https://httpbin.org/json: Error: 503 Server Error: Service Temporarily Unavailable for url: https://httpbin.org/json
