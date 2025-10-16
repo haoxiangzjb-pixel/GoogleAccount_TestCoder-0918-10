@@ -1,11 +1,3 @@
 ```
-# PowerShell script files
-*.ps1
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
+*.json
 ```
