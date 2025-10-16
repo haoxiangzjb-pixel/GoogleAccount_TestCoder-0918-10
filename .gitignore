@@ -1,50 +1,6 @@
-```
-# Configuration files
-*.hcl
+Nothing should be ignored in this case, as the added file is a simple HTML source file (.html) which is not a build artifact, dependency, or temporary file. Only source/config files are present in the changes.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+Therefore, the output is empty:
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Build artifacts
-dist/
-build/
-coverage/
-htmlcov/
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
+```(empty — output nothing)
 ```
