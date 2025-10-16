@@ -1,42 +1,34 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rprofile.swp
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-renv/
-packrat/
+target/
+Cargo.lock
 
-# Compiled/Binary files
-*.so
-*.o
-*.dll
-*.dylib
-
-# Editor/IDE files
-.Rapp.history
-.Rhistory
-*.swp
-*.swo
-*.tmp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Rust-specific
+**/target/
+Cargo.lock
 ```
