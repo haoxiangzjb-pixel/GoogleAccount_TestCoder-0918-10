@@ -1,35 +1,21 @@
 ```
 # Compiled and build artifacts
+*.ji
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+julia-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -43,6 +29,23 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+target/
+.gradle/
+
+# Virtual environments
+.venv/
+venv/
+__pycache__/
 
 # Compressed files
 *.zip
