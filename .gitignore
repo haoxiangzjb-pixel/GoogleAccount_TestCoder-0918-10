@@ -1,3 +1,23 @@
 ```
-*.xml
+# Shell script backup/swap files
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
 ```
