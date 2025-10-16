@@ -1,92 +1,12 @@
-# Documentation
-*.md.swp
-*.md~
+```
+# Compiled and build artifacts
+*.pl
 
-f33bcff5310b6eb2.md.bak
-f33bcff5310b6eb2.md~
-
-# Temporary files
+# Logs and temp files
 *.tmp
-*.temp
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# Logs
 *.log
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.cargo/
-.go/
-zig-cache/
-zig-out/
-
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Testing
-.coverage
-htmlcov/
-coverage/
-.pytest_cache/
-.mypy_cache/
-.nyc_output/
-coverage-final.json
-
-# Compiled
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.jar
-*.war
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
