@@ -1,11 +1,4 @@
 ```
-# Compiled files
-*.m
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# Configuration files
+*.hcl
 ```
