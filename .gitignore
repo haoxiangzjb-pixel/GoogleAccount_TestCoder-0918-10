@@ -1,13 +1,31 @@
 ```
-# Temporary files
+# Puppet related
+*.pp.bak
+*.rb.bak
+.rubocop.yml
+.puppet-lint.rc
+
+# Dependencies
+modules/
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
 
-# Process list files
-*.csv
-*.txt
+# Environment
+.env
+.env.local
+.env.*
 
-# Generated script files
-*_v*.sh
-*_v*.ps1
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
