@@ -1,40 +1,21 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-.ENV/
-.ENV*/
-.venv.bak/
-venv.bak/
-
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-.env.*
-.env~
+# Simulation and build outputs
+sim/
+build/
+target/
+
+# Dependencies
+node_modules/
+venv/
 .venv/
+__pycache__/
+*.pyc
 
 # Editors
 .vscode/
@@ -42,26 +23,20 @@ venv.bak/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
+# Environment
+.env
+.env.local
+*.env.*
 
-# Build directories
-build/
-dist/
-*.egg
-*.egg-info/
-.tox/
-.coverage
-htmlcov/
-.coverage.*
-.nyc_output/
-istanbul/
+# Logs
+*.log
+
+# Coverage
 coverage/
+htmlcov/
+*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
