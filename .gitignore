@@ -1,5 +1,23 @@
 ```
-#Temp files
-*.txt
-tmp.*
+# Puppet related
+.r10k/
+.r10k.yml
+puppet-lint.cache
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
