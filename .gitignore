@@ -1,18 +1,1 @@
-```bash
-# Shell scripts that might be temporary
-*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored in this case, as only a single Python source file (`django_view_7a2b9c4d.py`) was added without any build artifacts, dependencies, or temporary files.
