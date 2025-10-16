@@ -1,31 +1,43 @@
 ```
-# Build system
-*.mk
-Makefile_*.mk
+# PHP-specific ignores
+*.php~
+*.php.bak
+*.php.swp
 
-# Temp files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Logs
+# Dependencies
+vendor/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.backup
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+.env.bak
 
 # Editors
 .vscode/
@@ -36,4 +48,34 @@ target/
 # System
 .DS_Store
 Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Network Trash Folder
+Temporary Items
+apv
+.Susie
+*.core
+*.db
+*.db-journal
+*.log
+*.tmp
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Network Trash Folder
+Temporary Items
+apv
+.Susie
+*.core
+*.db
+*.db-journal
 ```
