@@ -1,4 +1,5 @@
 ```
-LESHym3hBa5i1Aeo
-Makefile_content
+# Zig compiler distribution
+zig-*/**
 ```
+zig.tar.xz
