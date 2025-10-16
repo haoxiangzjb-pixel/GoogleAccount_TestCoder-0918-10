@@ -1,9 +1,12 @@
 ```
-# Compiled and build artifacts
-*.js
-*.min.js
-*.bundle.js
-dist/
-build/
-out/
+# Compiled files
+*.o
+*.obj
+*.out
+
+# Executables
+hello
+
+# Build artifacts
+makefile_random
 ```
