@@ -1,1 +1,27 @@
-Nothing should be ignored in this case, as the only change is adding a Swift source file (MyViewController.swift), which is source code that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
+```
+# Go build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.dylib
+*.test
+*.prof
+
+# Go workspace
+bin/
+pkg/
+obj/
+
+# Go modules cache (if using vendor)
+vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+```
