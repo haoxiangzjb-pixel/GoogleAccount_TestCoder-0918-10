@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'bhbykdtivu.py' is a source code file and should not be added to .gitignore.
+```
+# R analysis files
+*.r
+```
