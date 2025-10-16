@@ -1,11 +1,9 @@
 ```
-# PowerShell script files
-*.ps1
+# GraphQL files
+*.graphql
 
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# If these are generated schema files, you might want to ignore them
+# Otherwise, remove this line if they are source files
+user_schema.graphql
+yjlxVAmh82Qt.graphql
 ```
