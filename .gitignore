@@ -1,75 +1,33 @@
-```
-# Web artifacts
-*.html
+```matlab
+# MATLAB specific
+*.m~
+*.fig~
+*.mat
+*.log
+*.tmp
 
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Dependencies and build artifacts
++*
 *.o
 *.obj
-dist/
-build/
-*.class
-*.exe
 *.dll
 *.so
 *.a
-*.out
+*.lib
+*.dylib
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment and config
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
