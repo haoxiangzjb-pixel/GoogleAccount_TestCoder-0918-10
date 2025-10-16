@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package userprofile;
+
+message UserProfile {
+  string user_id = 1;
+  string name = 2;
+  string email = 3;
+  string avatar = 4;
+}
+
+message GetUserProfileRequest {
+  string user_id = 1;
+}
+
+message GetUserProfileResponse {
+  UserProfile profile = 1;
+  bool found = 2;
+}
+
+service UserProfileService {
+  rpc GetUserProfile(GetUserProfileRequest) returns (GetUserProfileResponse);
+}
