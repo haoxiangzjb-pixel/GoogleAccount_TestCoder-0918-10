@@ -1,36 +1,24 @@
 ```
-# Swift build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
-*.o
+# Compiled and build artifacts
+*.plc
+*.plx
+*.out
 
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserdatad/
-*.xccheckout
-*.playground/
-xcuserdata/
+# Dependencies
+cpan/
+local/
 
-# Build results
-build/
-DerivedData/
-
-# Temporary files
-*.tmp
-*.temp
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Dependencies
-Pods/
-Carthage/
-.swift-version
+*.env.*
 ```
