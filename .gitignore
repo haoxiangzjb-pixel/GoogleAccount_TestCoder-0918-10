@@ -1,28 +1,35 @@
 ```
-# Database files
-*.db
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Dependencies
+node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.nyc_output/
+*.coverage
 
 # OS generated files
 .DS_Store
