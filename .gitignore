@@ -1,35 +1,40 @@
 ```
-# Build artifacts
+# Docker related
+Dockerfile
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
 *.o
-*.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.obj
+*.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# System
-.DS_Store
-Thumbs.db
 *.tmp
 
-# Logs
+# System files
+.DS_Store
+Thumbs.db
 *.log
 
 # Environment
