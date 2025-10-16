@@ -1,1 +1,21 @@
-Nothing to output - the added file 'print_numbers.go' is a source code file and should not be ignored.
+```
+# Compiled Scala files
+*.class
+
+# Dependencies
+target/
+lib/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+```
