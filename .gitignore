@@ -1,22 +1,26 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
 # Dependencies
-.julia/
-.zig-cache/
+cpanfile/
+local/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
