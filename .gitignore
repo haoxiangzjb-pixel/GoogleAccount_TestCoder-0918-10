@@ -1,5 +1,24 @@
-(postgres_connect_9123.py is a source file, so no ignores needed)
+```
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.vbe
+*.bas~
+*.vba~
 
-```python
+# Office/Excel related
+*.xlsm
+*.xlsb
+*.xlam
+*.xla
+*.xlt
+*.xltm
 
+# Backup and temporary files
+*~
+*.tmp
+*.bak
+*.old
+*.~*
 ```
