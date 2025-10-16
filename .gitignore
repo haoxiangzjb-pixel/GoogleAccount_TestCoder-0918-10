@@ -1,28 +1,4 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
-
-# Dependencies
-Pods/
-Carthage/
-.build/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# macOS
-.DS_Store
+# Shader files
+*.fs
 ```
