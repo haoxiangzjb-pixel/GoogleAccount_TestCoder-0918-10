@@ -1,21 +1,27 @@
 ```
-# Compiled files
-*.class
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Dependencies
-target/
-.libs/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
