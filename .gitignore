@@ -1,46 +1,43 @@
 ```
-# Temp files
+# Compiled Haskell files
+*.hi
+*.o
+*.so
+*.dyn_o
+
+# Haskell build artifacts
+dist/
+dist-newstyle/
+cabal-dev/
+.cabal-sandbox/
+*.prof
+*.v1r
+*.v2r
+*.v3r
+*.v1i
+*.v2i
+*.v3i
+
+# Temporary files
 *.tmp
 *.temp
-*.ini
+*~
 
 # Logs
 *.log
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
