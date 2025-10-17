@@ -1,38 +1,32 @@
-```gitignore
+```yml
+# Configuration files
+*.yml
+*.yaml
+
+# Backup and temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# Logs
+*.log
+
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors and IDEs
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build and distribution
-dist/
-build/
-*.egg-info/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Backup files
+*~
+*.bak
+*.backup
 
 # System files
 .DS_Store
