@@ -1,21 +1,31 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```perl
+# Perl-specific
+*.pl~
+*.plx~
+*.pm~
+*.pod~
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Logs
+# Dependencies
+lib/
+blib/
+pm_to_blib
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
@@ -23,18 +33,10 @@ env/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.pytest_cache/
-.mypy_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+# System files
+.DS_Store
+Thumbs.db
 ```
