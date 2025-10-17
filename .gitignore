@@ -1,14 +1,1 @@
-```
-# Compiled files
-*.m~
-*.o
-*.obj
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-```
+Nothing to output - the change list contains only a PowerShell script file (.ps1) which is source code and should not be ignored.
