@@ -1,1 +1,37 @@
-(recipe_chef_install.rb is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+lib/
+libs/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Package manager
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+```
