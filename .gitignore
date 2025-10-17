@@ -1,1 +1,14 @@
-(image_processor.py, qs52bbsgis.jpg, test_image.jpg are source/config files and images - no build artifacts, dependencies, or temp files to ignore)
+```bash
+# Temporary shell scripts
+*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+```
