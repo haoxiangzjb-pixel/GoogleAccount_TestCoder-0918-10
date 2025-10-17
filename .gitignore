@@ -1,92 +1,39 @@
-# Documentation
-*.md.swp
-*.md~
-
-f33bcff5310b6eb2.md.bak
-f33bcff5310b6eb2.md~
-
+```
 # Temporary files
 *.tmp
-*.temp
-
-# Backup files
-*~
-*.bak
-*.backup
 
 # Logs
 *.log
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Dependencies
-node_modules/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.cargo/
-.go/
-zig-cache/
-zig-out/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Testing
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
-htmlcov/
-coverage/
-.pytest_cache/
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
 .mypy_cache/
-.nyc_output/
-coverage-final.json
+.pytest_cache/
+.hypothesis/
 
-# Compiled
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.jar
-*.war
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Generated files
+api_response_*.json
+```
