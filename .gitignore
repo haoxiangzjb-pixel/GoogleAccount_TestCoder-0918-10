@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Configuration files
+*.yml
+*.yaml
 ```
