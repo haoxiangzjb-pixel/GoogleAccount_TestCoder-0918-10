@@ -1,36 +1,52 @@
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
 # Dependencies
 node_modules/
-
-# Build artifacts
-dist/
-build/
-coverage/
-htmlcov/
-
-# Logs
-*.log
-
-# Environment
+venv/
+.venv/
 .env
 .env.local
 .env.*
 
-# Editor/IDE
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# OS generated
+# System files
 .DS_Store
 Thumbs.db
 
-# Package manager
-package-lock.json
+# Logs
+*.log
 
-# Test files
-*.test.js
-*.spec.js
-test_*.js
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
@@ -55,5 +71,4 @@ test_*.js
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 ```
