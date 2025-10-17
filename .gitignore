@@ -1,53 +1,5 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.bin
-*.hex
-*.vcd
-*.vvp
-*.fst
-*.ghw
-*.vlog
-*.svlog
-
-# Dependencies
-lib/
-libs/
-dependencies/
-build/
-target/
-dist/
-out/
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Simulation and synthesis tools
-sim/
-syn/
-work/
-*.db
-*.pb
-*.log
-*.jou
-*.str
-*.wdb
-*.wlf
-*.dsn
-*.mr
-*.sr
-*.tr
-*.gmon
+# GraphQL schema files are source code - don't ignore them
+# pyghrpqy7t.graphql
+# schema.graphql
 ```
