@@ -1,3 +1,32 @@
-(profile-78054.ts is a TypeScript source file, which should not be ignored according to the rules since it's a source code file)
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Distribution and build
+dist/
+build/
+target/
+*.out
+```
