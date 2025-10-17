@@ -1,44 +1,12 @@
+```toml
+# Configuration files that might contain sensitive data
+*.toml
+!app_config.toml
+!02mo95j03l.toml
 ```
-# Compiled and build artifacts
-*.vcd
-*.vvp
-*.blif
-*.eblif
-*.asc
-*.bin
-*.hex
-*.out
-*.obj
-*.o
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-*.dylib
+Wait, I need to reconsider. The files being added are `.toml` configuration files, which are source/config files, not build artifacts or temp files. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+The added files `02mo95j03l.toml` and `app_config.toml` are both `.toml` files which are configuration files, not build artifacts.
 
-# Simulation and synthesis tools
-*.fst
-*.lxt
-*.lx2
-*.lxt2
-*.trn
-*.sim
-*.vlog
-*.sdf
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(empty — output nothing)
