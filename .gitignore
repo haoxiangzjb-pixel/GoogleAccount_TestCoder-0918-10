@@ -1,15 +1,39 @@
 ```
-# Temporary/perl-specific files
-*.pl~
-*_$$.pl
-*_37$.pl
-*_537326917.pl
+# Compiled and build artifacts
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
 ```
