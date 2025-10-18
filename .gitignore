@@ -1,11 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Compiled files
+*.plc
+*.plx
 
 # Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
 
 # Environment
 .env
@@ -15,4 +16,13 @@
 # Editors
 .vscode/
 .idea/
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
