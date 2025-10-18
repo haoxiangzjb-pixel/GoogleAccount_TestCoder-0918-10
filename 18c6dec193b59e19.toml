@@ -1,0 +1,19 @@
+[app]
+name = "MyApplication"
+version = "1.0.0"
+debug = true
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+url = "postgresql://localhost/myapp"
+pool_size = 10
+ssl_enabled = false
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
