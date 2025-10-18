@@ -1,11 +1,30 @@
 ```
-# Temp files
-*.tmp
-*~
+# Database files
+*.db
 
-# Build artifacts
-Makefile_*
+# Python compiled files
+*.pyc
+__pycache__/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python virtual environments
+venv/
+.venv/
 ```
