@@ -1,5 +1,1 @@
-```
-#Temp files
-*.txt
-tmp.*
-```
+Nothing should be ignored based on the provided file changes. The added file `user_setup_58846.rb` is a source code file that should be tracked in version control.
