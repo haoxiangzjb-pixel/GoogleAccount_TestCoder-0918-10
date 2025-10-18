@@ -1,4 +1,1 @@
-```
-# CI/CD
-.github/workflows/
-```
+Nothing should be ignored in this case. The added file 'IwEpaX85uq.f90' is a source code file (Fortran file with .f90 extension), and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
