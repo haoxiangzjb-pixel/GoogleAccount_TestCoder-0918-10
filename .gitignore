@@ -1,1 +1,6 @@
-(filter_strings_67890.kt)
+```
+*.tmp
+*.swp
+*.log
+tmp.*
+```
