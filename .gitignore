@@ -1,14 +1,15 @@
-```bash
+```
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.out
+*.class
 *.exe
 *.dll
 *.so
 *.a
+*.out
 
 # Dependencies
 .venv/
@@ -20,6 +21,7 @@ target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+.julia/
 
 # Logs and temp files
 *.log
@@ -35,6 +37,8 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
@@ -68,4 +72,11 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage/
+.rake_opts
 ```
