@@ -1,25 +1,19 @@
 ```
-# Generated .gitignore for process monitoring scripts
-
-# CSV output files
-*.csv
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.sh.swp
+*.sh.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs
+*.log
 
-# System files
-.DS_Store
-Thumbs.db
+# Backup files
+*~
+*.bak
+*.backup
 ```
