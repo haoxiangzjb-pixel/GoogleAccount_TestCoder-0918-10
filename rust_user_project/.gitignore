@@ -1,0 +1,3 @@
+target/
+**/user_data_*.txt
+Cargo.lock
