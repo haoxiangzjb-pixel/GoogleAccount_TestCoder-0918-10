@@ -1,11 +1,4 @@
 ```
-# R and plotting outputs
-*.r
-*.R
-*.pdf
-*.png
-
-# Temporary and output files
-*.tmp
-*.out
+# Generated from file changes
+*.thrift
 ```
