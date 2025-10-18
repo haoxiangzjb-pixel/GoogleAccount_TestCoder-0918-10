@@ -1,17 +1,34 @@
 ```
-# Compiled and build artifacts
-*.class
-target/
+#Compiled and build artifacts
+*.pp
 
-# Dependencies
-.m2/
-.gradle/
-
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Editors
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
 .vscode/
 .idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
