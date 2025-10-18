@@ -1,5 +1,137 @@
-(button-style-2847.css is a source file, so no ignores needed)
+```
+# Temporary files
+*.tmp
+*~
 
-```css
+# Environment files
+.env
+.env.local
+.env.*
 
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+# C/C++
+*.a
+*.dylib
+*.so
+
+# Go
+*.exe
+*.test
+*.prof
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+
+# Rust
+target/
+
+# Julia
+julia-*/
+
+# Zig
+zig*/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Test files
+.pytest_cache/
+.mypy_cache/
+.tox/
+.nox/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+env.bak/
+
+# Distribution artifacts
+dist/
+build/
+*.egg
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# System files
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
 ```
