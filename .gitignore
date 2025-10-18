@@ -1,5 +1,1 @@
-```
-# Test files
-*test*.js
-*.test.js
-```
+Nothing should be ignored based on the provided file changes, as only a Python source file (`tf_linear_model_5695.py`) was added without any build artifacts, dependencies, or temporary files.
