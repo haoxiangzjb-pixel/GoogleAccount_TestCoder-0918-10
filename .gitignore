@@ -1,10 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmp.*
-
-# Go-specific ignores
-*.mod
-*.sum
-*.go~
-```
+Nothing should be ignored based on the provided file changes. The added file 'opencv_m6unyx9e.py' is a source code file that should be tracked in version control.
