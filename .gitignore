@@ -1,35 +1,39 @@
 ```
-# R build artifacts and temporary files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Image files (if generated/computed)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
+# Dependencies
+target/
+.gradle/
+lib/
+deps/
 
-# Temporary files
-*.tmp
-*.temp
-*~
-.swp
-.swo
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# R-specific cache
-.Rapp.history
-.Rproj.user/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution
+build/
+dist/
+out/
+
+# Package manager
+node_modules/
+__pycache__/
+*.egg-info/
 ```
