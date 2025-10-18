@@ -1,25 +1,7 @@
 ```
-# Compiled and build artifacts
-*.fsx~
-*.fsx.interim
+# SQL query files (if generated/temporary)
+*.sql
 
-# Dependencies
-.paket/
-.packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# If these are temporary/intermediate files, ignore them
+xIqQZHDh0x.sql
 ```
