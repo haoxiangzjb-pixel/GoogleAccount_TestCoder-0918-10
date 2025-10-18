@@ -1,66 +1,140 @@
 ```
-# Python
+# Compiled and build artifacts
+*.pyc
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-*.pot
-*.pyc
-*.pyo
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+*.o
+*.obj
 
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
+# Dependencies
+.venv/
+venv/
+node_modules/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
+.env.local
+.env.*
 
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# JavaScript/Node specific
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+
+# C/C++ specific
+*.a
+*.exe
+*.dll
+*.so
+
+# Go specific
+*.exe
+*.test
+*.prof
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+
+# Rust specific
+*.dll
+*.exe
+*.so
+target/
+
+# Julia specific
+julia-*/
+
+# Zig specific
+zig*/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# IDE specific
+.vs/
+.electron/
+.nyc_output/
+.coverage/
+.istanbul.yml
+.nyc_output/
+coverage/
+.nyc_output/
+.recommenders
+.tern-port
+.vscode-test/
 ```
 
-Wait, let me reconsider this. The added files are just two Python source files (`hyphiz07n5.py` and `pymongo_insert_script.py`), and there are no build artifacts, dependency directories, or temporary files in the change list. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+Wait, let me reconsider this. The only file added is `users_query.sql` which is a source code file. There are no build artifacts, dependencies, or temporary files in the change list that would require ignoring.
 
-(empty — output nothing)
+```
+
+```
