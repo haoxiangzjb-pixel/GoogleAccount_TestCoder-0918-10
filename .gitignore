@@ -1,1 +1,41 @@
-Nothing should be ignored based on the provided file changes. The only added file is `HelloScala.scala`, which is a source code file and should not be ignored.
+```
+# Kotlin compiler distribution
+kotlinc/
+kotlin-compiler-*.zip
+
+# Compiled Kotlin files
+*.class
+*.jar
+*.war
+*.kotlin_metadata
+
+# Dependencies
+.libs/
+lib/
+
+# Build artifacts
+build/
+dist/
+target/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
