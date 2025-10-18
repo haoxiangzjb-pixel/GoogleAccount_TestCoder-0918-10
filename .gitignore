@@ -26,11 +26,22 @@ env/
 .idea/
 
 # Coverage reports
-.coverage
 coverage/
 htmlcov/
+.coverage
 
 # Python cache
-.mypy_cache/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Testing
 .pytest_cache/
+.mypy_cache/
 ```
