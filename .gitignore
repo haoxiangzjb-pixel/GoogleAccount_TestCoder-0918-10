@@ -1,26 +1,4 @@
-```
-# Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
-
-# Dependencies
-deps/
-rebar3
-
-# Logs and temp files
-*.log
-erl_crash.dump
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+```toml
+# Configuration files
+config_*.toml
 ```
