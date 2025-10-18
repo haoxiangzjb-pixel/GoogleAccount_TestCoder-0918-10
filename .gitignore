@@ -1,12 +1,12 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+```powershell
+# PowerShell and shell script artifacts
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Shell script artifacts
+*.sh~
 
 # Logs and temp files
 *.log
@@ -22,29 +22,7 @@ node_modules/
 .vscode/
 .idea/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.zip
-
-# R specific
-.Rhistory
-.RData
-.Rproj.user/
 ```
