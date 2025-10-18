@@ -1,7 +1,6 @@
 ```
-# Compiled files
-*.plc
-*.plx
+# Perl-specific ignores
+*.pl~
 
 # Logs and temp files
 *.log
@@ -11,18 +10,13 @@
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Backup files
-*~
-*.bak
-*.backup
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
