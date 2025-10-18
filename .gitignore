@@ -1,60 +1,133 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# SQL dump files
+*.sql
 
-# Dependencies
-.venv/
-venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
 *.swo
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-# Build directories
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
 dist/
 build/
-target/
+coverage/
+.nyc_output/
+.jest/
+
+# Java
 *.class
+*.jar
+*.war
+*.ear
+*.tar
+*.tar.*
+*.tgz
+*.zip
+target/
+.gradle/
+build/
 
-# Package managers
-node_modules/
-.pnpm-store/
-.yarn/
-.yarn-cache/
-.npm/
-.bower-cache/
-.bower-registry/
-.bower-packages/
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.swp
+*~
 
-# Compressed files
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.config/yardoc
+.yardoc
+Gemfile.lock
+.installed.db
+_yardoc/
+@@
+.rbx/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Go
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.dylib
+*.test
+*.prof
+*.out
+bin/
+
+# Rust
+*.o
+*.a
+*.so
+*.rlib
+*.dylib
+*.dSYM/
+target/
+
+# Julia
+*.jl.c
+*.jl.o
+*.jl.so
+.julia/
+.julia_scratch/
+
+# Compression
 *.zip
 *.gz
 *.tar
@@ -78,7 +151,65 @@ node_modules/
 *.tar.xz
 *.tar.zst
 
-# Lua specific
-*.luac
-?.lua
+# Images (if accidentally added)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
+*.svg
+*.ico
+*.tiff
+*.tif
+*.psd
+*.ai
+*.eps
+*.raw
+*.cr2
+*.nef
+*.orf
+*.sr2
+
+# Databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Backup files
+*~
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+*.temp
+
+# IDE specific
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+*~
+.DS_Store?
+.DS_Store
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Thumbs.db
 ```
