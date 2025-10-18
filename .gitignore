@@ -1,5 +1,32 @@
 ```
-# VBA files - assuming these are source files, not ignoring them
-# format_excel_sheet.vba
-# zh5ts4fc2w.vba
+# Zig build artifacts and dependencies
+zig-*/
+zig-*.tar.xz
+
+# Build directories
+build/
+dist/
+
+# Dependencies
+.zig-cache/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
 ```
+zig.tar.xz
