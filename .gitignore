@@ -1,20 +1,25 @@
 ```
-# Compiled files
-*.plc
-*.plx
-*.pmc
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-*/
 
-# Logs and temp files
+# Compressed Zig distribution
+*.tar.xz
+*.tar.xz.*
+
+# Build directories (if any)
+build/
+dist/
+
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -24,25 +29,14 @@
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
-.coverage
+*.coverage
+.pytest_cache/
+.mypy_cache/
 
-# Python specific (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-.eggs/
-dist/
-build/
-*.dist-info/
-*.egg
-
-# Compressed files
+# Compression artifacts
 *.zip
 *.gz
 *.tar
