@@ -1,34 +1,34 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.packages
-build/
-*.g.dart
-*.freezed.dart
-*.config.dart
+# Erlang/OTP
+*.beam
+*.app
+*.app.src
+ebin/
+_logs/
+log/
 
 # Dependencies
-pubspec.lock
+rebar3
+.rebar3/
+_build/
 
 # Environment
 .env
 .env.local
-.env.
-*.env
+.env.*
 
-# Logs
-*.log
-**/logs
-
-# Temporary files
-*.tmp
-*.temp
-.DS_Store
-Thumbs.db
-
-# Editor
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Logs and temp files
+*.log
+*.tmp
+erl_crash.dump
+
+# OS
+.DS_Store
+Thumbs.db
 ```
