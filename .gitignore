@@ -1,9 +1,5 @@
 ```
-# Compiled and build artifacts
-*.js
-*.min.js
-*.bundle.js
-dist/
-build/
-out/
+# VBA files - assuming these are source files, not ignoring them
+# format_excel_sheet.vba
+# zh5ts4fc2w.vba
 ```
