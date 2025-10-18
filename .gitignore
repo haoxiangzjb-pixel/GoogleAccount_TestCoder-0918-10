@@ -1,33 +1,27 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.beam
+*.app
+*.app.src
+ebin/
+_build/
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+rebar3/
+erl_crash.dump
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Build directories
-build/
-dist/
-target/
 ```
