@@ -1,26 +1,25 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+*.jl.c
 
 # Dependencies
-deps/
-rebar3
+julia-*/
 
 # Logs and temp files
 *.log
-erl_crash.dump
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
-.DS_Store
-Thumbs.db
+# Build directories
+build/
+dist/
 ```
