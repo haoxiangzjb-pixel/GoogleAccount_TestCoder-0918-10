@@ -1,33 +1,44 @@
 ```
-# Temporary files
-*.tmp
-*.ri29Mzzg2g.nim
-
-# Compiled and build artifacts
-*.nimble
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Compiled files
 *.o
 *.obj
+*.hi
+*.chi
+*.chs
+
+# Build artifacts
+dist/
+build/
+*.out
 
 # Dependencies
-.nimble/
-nimcache/
+.cabal-sandbox/
+cabal-dev/
+*.cabal/packages/
+*.cabal-sandbox/
+.cabal/
+.stack-work/
 
 # Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
 ```
