@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing to output - the change list contains only a source code file (.pl - Perl file) which should not be ignored.
