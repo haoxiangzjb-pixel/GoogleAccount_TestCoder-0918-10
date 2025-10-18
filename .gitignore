@@ -1,19 +1,68 @@
 ```
-# Environment files
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+.buildlog
+.packages
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+*.dill
+*.pch
+*.i
+*.ii
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Build artifacts
+build/
+dist/
+target/
 ```
