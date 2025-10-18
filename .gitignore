@@ -2,24 +2,32 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
 *.out
 
 # Dependencies
-build/
-dist/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.test
+*.prof
+cover.out
 ```
