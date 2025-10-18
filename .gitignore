@@ -1,1 +1,9 @@
-Nothing should be ignored in this case, as the only added file is a Python source file (.py) which should be tracked in version control.
+```
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.rda
+```
