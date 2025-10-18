@@ -1,7 +1,18 @@
 ```
-# Temporary shell scripts
-*.sh.swp
-*.sh~
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -11,9 +22,21 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.swiftpm/
 ```
