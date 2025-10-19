@@ -1,5 +1,27 @@
 ```
+# Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.ali
+*.o.d
+*.so
+*.dll
+*.exe
+
+# Dependencies
+*.lib
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Ada-specific build artifacts
+obj/
+exec/
 ```
