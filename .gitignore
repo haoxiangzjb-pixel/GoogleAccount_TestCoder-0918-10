@@ -1,5 +1,1 @@
-```
-# Zig compiler distribution
-zig-linux-x86_64-0.14.0/
-```
-zig.tar.xz
+Nothing should be ignored based on the provided file changes. The added file `mysql_select_b5eb86c4.py` is a Python source file that should be tracked in version control.
