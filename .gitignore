@@ -1,44 +1,36 @@
 ```
-# Temporary/Generated files
-*.tmp
-*.temp
-
-# Go-specific
-*.o
-*.a
-*.out
-*.test
-*.prof
-go.mod
-go.sum
-vendor/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.
-*.env
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Dependencies
+node_modules/
 
 # Build artifacts
 dist/
 build/
 target/
+
+# Package lock files
+package-lock.json
+
+# Environment files
+.env
+.env.local
+.env.
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Coverage reports
+coverage/
+htmlcov/
+
+# Test files
+*.test.js
 ```
