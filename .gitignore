@@ -1,29 +1,55 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
+*.vcd
+*.fst
+*.vvp
 *.out
+*.bin
+*.hex
+*.bit
+*.sof
+*.pof
+*.jed
+*.svf
+*.vlog
+*.vlib
+*.sdf
+*.sdc
+*.sdf.log
+*.log
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
+# Simulation and synthesis tools
+*.vcd
+*.fst
+*.wlf
+*.dsn
 *.log
 *.tmp
-*.swp
+*.bak
+*.~*
+*~
+*.backup
+*.bak~
 
-# Environment
-.env
-.env.local
-.env.
+# Common build directories
+build/
+dist/
+output/
+work/
+work_/
+sim/
+synth/
+impl/
+prog/
 
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# Go-specific
-*.test
-*.prof
+# System files
+.DS_Store
+Thumbs.db
 ```
