@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'AI3oNGpHrG.hs' appears to be a source code file (Haskell), and there are no build artifacts, dependencies, or temporary files in the changes that warrant being added to .gitignore.
+Nothing should be ignored based on the provided file changes, as they are both Vue component files (.vue) which are source code files and not build artifacts, dependencies, or temporary files.
