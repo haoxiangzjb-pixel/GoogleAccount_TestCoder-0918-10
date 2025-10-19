@@ -1,1 +1,67 @@
-(random_page.html is a source file, so nothing should be ignored)
+```
+# Configuration files
+*.yml
+*.yaml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.nox/
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+dist/
+build/
+*.egg
+*.egg-info/
+MANIFEST
+.coverage
+.cache/
+
+# System files
+.DS_Store
+Thumbs.db
+.directory
+*.swp
+*.swo
+*~
+```
