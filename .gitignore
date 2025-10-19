@@ -1,5 +1,46 @@
 ```
-zig-out/
-zig-cache/
-*.zig-cache
+# Compiled and build artifacts
+*.hs-boot
+*.hi
+*.o
+*.p_o
+
+# Dependencies
+.hoogle/
+.hlint/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution and build
+dist/
+dist-newstyle/
+cabal-dev/
+*.tgz
+
+# Hugs and GHCi files
+*.hcr
+*.cache
+
+# Coverage
+.coverage
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
