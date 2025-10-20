@@ -1,13 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
+*.m
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
+julia-*/
+zig*/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -23,23 +25,14 @@ venv/
 .vscode/
 .idea/
 
-# Coverage
+# Coverage and testing
+.coverage
 coverage/
 htmlcov/
-.coverage
+.mypy_cache/
+.pytest_cache/
 
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Backup files
-*~
-*.bak
-*.swp
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
