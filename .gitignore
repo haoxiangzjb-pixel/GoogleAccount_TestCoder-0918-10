@@ -1,55 +1,28 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.vvp
-*.out
-*.bin
-*.hex
-*.bit
-*.sof
-*.pof
-*.jed
-*.svf
-*.vlog
-*.vlib
-*.sdf
-*.sdc
-*.sdf.log
-*.log
+# Compiled files
+*.beam
+*.app
+*.app.src
 
-# Simulation and synthesis tools
-*.vcd
-*.fst
-*.wlf
-*.dsn
-*.log
-*.tmp
-*.bak
-*.~*
-*~
-*.backup
-*.bak~
+# Dependencies
+deps/
+_build/
 
-# Common build directories
-build/
-dist/
-output/
-work/
-work_/
-sim/
-synth/
-impl/
-prog/
-
-# IDE and editor files
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
