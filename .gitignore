@@ -1,4 +1,52 @@
 ```
-# Compiled and build artifacts
-*.r
+# Compressed files
+*.pl
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editor/IDE files
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.gradle/
 ```
