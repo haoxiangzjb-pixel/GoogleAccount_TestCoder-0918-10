@@ -1,11 +1,25 @@
 ```
-# R and plotting outputs
-*.r
-*.R
-*.pdf
-*.png
+# Output files
+output_*.txt
 
-# Temporary and output files
-*.tmp
+# Swap files
+*.swp
+*.swo
+swap_template
+
+# Build artifacts
+*.o
+*.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
