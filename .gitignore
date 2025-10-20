@@ -1,28 +1,4 @@
 ```
-# Compiled files
-*.beam
-*.app
-*.app.src
-
-# Dependencies
-deps/
-_build/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+# Temporary data files
+*.txt
 ```
