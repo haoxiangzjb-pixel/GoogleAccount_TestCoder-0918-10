@@ -1,16 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Compiled Java/Scala classes
+*.class
 
 # Dependencies
-.nimble/
-nimcache/
+target/
+lib/
+.libs/
 
 # Logs and temp files
 *.log
@@ -20,13 +15,21 @@ nimcache/
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.iml
+*.ipr
+*.iws
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution artifacts
+dist/
+build/
 ```
