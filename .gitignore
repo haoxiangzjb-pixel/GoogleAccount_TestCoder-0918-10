@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file 'W77dwJORI3.hs' appears to be a Haskell source file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
