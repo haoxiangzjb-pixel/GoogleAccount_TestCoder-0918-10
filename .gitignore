@@ -1,73 +1,34 @@
 ```
 # Compiled files
-*.swiftmodule
-*.swiftdo
-*.sib
-*.sil
+*.dart.js
+*.js
+*.map
 
 # Build artifacts
-.build/
-DerivedData/
-*.app
-*.ipa
-*.dSYM/
+build/
+dist/
+out/
 
 # Dependencies
-Carthage/
-Pods/
-vendor/
+.pub/
+.dart_tool/
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor files
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache (if mixed project)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-
-# Node.js (if mixed project)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments (if mixed project)
-venv/
-.venv/
-.env/
-
-# Gradle (if mixed project)
-.gradle/
-build/
-
-# MyPy (if mixed project)
-.mypy_cache/
-.pytest_cache/
-
-# Distribution / packaging
-*.tar.gz
-*.whl
-dist/
+# OS
+.DS_Store
+Thumbs.db
 ```
