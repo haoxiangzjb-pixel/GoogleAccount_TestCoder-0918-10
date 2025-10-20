@@ -1,15 +1,9 @@
 ```
-# Ansible
-*.retry
-*.log
-
-# Temporary files
+# Temp files
 *.tmp
-*.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 ```
