@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `MainActivity_x7k9p2n4.kt` appears to be a Kotlin source code file, which should not be ignored.
+```
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+```
