@@ -1,14 +1,5 @@
 ```
-# Compiled files
-*.bas~
-
-# Backup files
-*~
-
-# Temporary files
+#Temp files
 *.tmp
-*.temp
-
-# Logs
-*.log
+tmp.*
 ```
