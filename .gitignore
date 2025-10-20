@@ -1,34 +1,43 @@
 ```
-# Erlang/OTP
-*.beam
-*.app
-*.app.src
-ebin/
-_logs/
-log/
+# Configuration files
+*.yaml
+*.yml
 
-# Dependencies
-rebar3
-.rebar3/
-_build/
-
-# Environment
+# Environment and temporary files
 .env
 .env.local
-.env.*
+*.tmp
+*.log
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-erl_crash.dump
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
-# OS
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System files
 .DS_Store
 Thumbs.db
 ```
