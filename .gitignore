@@ -1,26 +1,3 @@
-```
-# Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+Nothing should be ignored in this case, as the only added file is a source code file (.erl) without any build artifacts, dependencies, or temporary files in the changes.
 
-# Dependencies
-deps/
-rebar3
-
-# Logs and temp files
-*.log
-erl_crash.dump
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-```
+Output: (empty)
