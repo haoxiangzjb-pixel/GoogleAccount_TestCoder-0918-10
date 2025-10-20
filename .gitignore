@@ -1,35 +1,16 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# VBA files
+*.vba
 
-# Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
-DerivedData/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
+# Backup files
+*.bak
+*.~*
 *~
 
-# Build outputs
-build/
-dist/
-*.app
-*.ipa
-*.dSYM
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
