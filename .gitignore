@@ -1,41 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# VBA files that might be temporary or generated
+*.vba
 
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# If these are temporary/intermediate files, ignore them
+ubrjxignk6.vba
 ```
