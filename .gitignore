@@ -1,35 +1,76 @@
 ```
-# R-specific files
-*.rds
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Rapp.history
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-.Rpackages/
-renv/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.Rproj.user/
-.vscode/
-.idea/
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 
 # Environment
 .env
 .env.local
-.env.*
+.env.
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 ```
