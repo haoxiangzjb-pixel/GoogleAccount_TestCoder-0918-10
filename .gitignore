@@ -1,37 +1,10 @@
 ```
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Dart-specific
-*.dart.js
-*.dart.js.map
-*.part.js
-*.part.js.map
-build/
-.dart_tool/
-.pub/
-packages/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Temp file from change list
-tmp.*
+# Configuration files with sensitive data
+*settings*.ini
+db_settings_*.ini
 ```
