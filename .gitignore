@@ -1,1 +1,1 @@
-Nothing should be ignored since only a single Fortran source file (.f90) was added without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored based on the provided file changes. The added file `mysql_select_query_8f3b1a9d.py` is a Python source file, which should not be ignored.
