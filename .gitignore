@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes. The added file `login_form_8923.vue` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
