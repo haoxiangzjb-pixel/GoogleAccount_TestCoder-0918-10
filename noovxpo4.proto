@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package profile;
+
+// Сервис для получения профиля пользователя
+service ProfileService {
+  // Метод для получения профиля по идентификатору
+  rpc GetProfile (GetProfileRequest) returns (GetProfileResponse);
+  
+  // Метод для получения профиля по имени пользователя
+  rpc GetProfileByUsername (GetProfileByUsernameRequest) returns (GetProfileResponse);
+}
+
+// Сообщение запроса получения профиля по ID
+message GetProfileRequest {
+  int64 user_id = 1;
+}
+
+// Сообщение запроса получения профиля по имени пользователя
+message GetProfileByUsernameRequest {
+  string username = 1;
+}
+
+// Сообщение ответа с информацией о профиле
+message GetProfileResponse {
+  Profile profile = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+// Сообщение с информацией о профиле
+message Profile {
+  int64 user_id = 1;
+  string username = 2;
+  string email = 3;
+  string first_name = 4;
+  string last_name = 5;
+  string avatar_url = 6;
+  int32 age = 7;
+  string bio = 8;
+  string phone = 9;
+  string country = 10;
+  string city = 11;
+  repeated string tags = 12;
+  int64 created_at = 13;
+  int64 updated_at = 14;
+}
