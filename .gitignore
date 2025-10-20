@@ -1,17 +1,10 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.ts.map
-
-# Dependencies
-node_modules/
+# Web artifacts
+*.html
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Editors
 .vscode/
@@ -20,5 +13,5 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 ```
