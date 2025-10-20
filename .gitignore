@@ -1,4 +1,11 @@
 ```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -22,6 +29,7 @@ venv/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -35,6 +43,12 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Distribution / packaging
+dist/
+build/
+target/
+.gradle/
 
 # Compressed files
 *.zip
