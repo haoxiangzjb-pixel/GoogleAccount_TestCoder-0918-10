@@ -1,15 +1,34 @@
 ```
-# Temporary/perl-specific files
-*.pl~
-*_$$.pl
-*_37$.pl
-*_537326917.pl
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
+
+# OCaml dependency directories
+_dune/
+.opam/
+esy.lock/
 
 # Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
-*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+
+# Temporary files
+*.tmp
 ```
