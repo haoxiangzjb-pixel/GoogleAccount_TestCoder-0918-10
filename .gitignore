@@ -1,1 +1,4 @@
-Nothing should be ignored since the added file 'EHRSWtYYXr.vue' is a source code file (.vue extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Build system
+Makefile
+```
