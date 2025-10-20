@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes. The added file 'square.fs' appears to be a source code file that should be tracked in version control.
+```
+*.tmp
+*.temp
+*.rb~
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+```
