@@ -1,40 +1,37 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# R-specific build artifacts and temp files
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rapp.history
+.Rprofile
+.Renviron
+*.rds
+*.rda
+*.Rout
+*.Rout.save
+*.Rcheck/
+.Rbuildignore
+*.so
+*.dll
 *.o
-*.obj
+*.a
+*.dylib
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
+*~
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# Environment and config
+.Rprofile
+.Renviron
+*.Rproj
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build directories
-dist/
-build/
-target/
+# Common temp files
+temp_*.r
+temp_script.r
+wYlnSOEURt.r
 ```
