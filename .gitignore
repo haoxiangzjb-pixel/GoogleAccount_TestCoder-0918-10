@@ -1,18 +1,31 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Database files
+*.db
 
-# Logs and temp files
-*.tmp
-*.swp
-*.log
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Environment
+# Dependencies
+.venv/
+venv/
+env/
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
