@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The only added file is `HelloScala.scala`, which is a source code file and should not be ignored.
+```
+# JSON files that might be temporary or generated
+*.json
+
+# If this is a specific generated file, you can be more specific
+b0jbsebzy1.json
+```
