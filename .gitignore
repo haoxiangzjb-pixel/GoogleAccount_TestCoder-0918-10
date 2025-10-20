@@ -1,15 +1,38 @@
 ```
-# Ansible
-*.retry
-*.log
+# Compiled and build artifacts
+*.fs
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 
-# Temporary files
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
