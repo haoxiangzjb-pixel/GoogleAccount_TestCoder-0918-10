@@ -1,1 +1,35 @@
-(random_page.html is a source file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+.dune/
+.opam/
+_jbuild/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.out
+```
