@@ -30,7 +30,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 #Dependencies
 node_modules/
 venv/
@@ -42,7 +41,6 @@ build/
 .pytest_cache/
 target/
 .gradle/
-
 #Editors and IDEs
 .vscode/
 .idea/
@@ -50,15 +48,14 @@ target/
 *.swo
 *.log
 *.tmp
-
-#System and environment files
-.DS_Store
-Thumbs.db
+#Environment files
 .env
 .env.local
 .env.*
-
 #Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
+#System files
+.DS_Store
+Thumbs.db
