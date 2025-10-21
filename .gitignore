@@ -34,7 +34,14 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
+*.env
+*.env.*
+.env.local
+.DS_Store
+Thumbs.db
+.coverage
+coverage/
+htmlcov/
 #Dependencies
 node_modules/
 venv/
@@ -46,21 +53,6 @@ build/
 .pytest_cache/
 target/
 .gradle/
-
-#Editors and IDEs
+#Editors
 .vscode/
 .idea/
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
