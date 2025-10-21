@@ -1,35 +1,66 @@
-```
-# Compiled Java/Scala classes
+#Compiled and build artifacts
+*.pyc
 *.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Dependencies
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
 target/
-lib/
-.libs/
+.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+#Editors and IDE files
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
+*.swp
+*.swo
+*.log
+*.tmp
 
-# Environment
+#Environment files
 .env
 .env.local
 .env.*
 
-# Coverage reports
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test reports
 coverage/
 htmlcov/
-*.coverage
-
-# Distribution artifacts
-dist/
-build/
-```
+.coverage
