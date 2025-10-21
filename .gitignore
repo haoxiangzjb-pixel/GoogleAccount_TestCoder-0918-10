@@ -1,5 +1,62 @@
-(button_style_23948.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
+# Compiled and build artifacts
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.o
+*.obj
+*.dylib
+*.jar
 
-```gitignore
+# Dependencies and package directories
+julia-*/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
