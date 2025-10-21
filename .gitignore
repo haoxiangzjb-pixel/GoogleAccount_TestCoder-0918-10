@@ -1,56 +1,66 @@
-```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
 *.obj
 *.exe
 *.dll
-*.nupkg
-*.cache
+*.so
+*.a
+*.out
 *.log
+*.tmp
+*.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Dependencies
-packages/
+#Dependencies
 node_modules/
-bower_components/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Build results
-Debug/
-Release/
-bin/
-obj/
-out/
-
-# Visual Studio
-.vs/
-*.userprefs
-TestResults/
-
-# Rider
+#Editors and IDEs
+.vscode/
 .idea/
 
-# Environment
+#Environment files
 .env
 .env.local
 .env.*
 
-# OS generated files
+#System files
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*~
-```
-
-Wait, let me reconsider this. The only added file is a C# source file (.cs), which is source code and should not be ignored. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list.
-
-(empty — output nothing)
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
