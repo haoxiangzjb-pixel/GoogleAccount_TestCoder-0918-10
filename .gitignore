@@ -1,25 +1,14 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-
-# Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Temporary and generated files
+temp_filename.txt
+*.ts
+# Environment and config files
+.env
+.env.local
+.env.
+# Editor and IDE files
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+*.swp
+*.swo
+*.log
+*.tmp
