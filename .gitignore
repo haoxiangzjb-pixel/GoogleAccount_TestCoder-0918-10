@@ -1,1 +1,23 @@
-(empty)
+# Fortran source files
+*.f90
+*.f
+*.F90
+*.F
+# Compiled binaries
+*.o
+*.mod
+*.exe
+*.out
+# Build directories
+build/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+# Environment files
+.env
+.env.local
+.env.*
