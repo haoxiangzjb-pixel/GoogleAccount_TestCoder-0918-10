@@ -1,21 +1,11 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Configuration files
+service-config.yaml
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Dependencies
-.julia/
-```
+# Editors
+.vscode/
+.idea/
