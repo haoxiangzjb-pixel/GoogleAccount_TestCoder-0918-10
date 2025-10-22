@@ -1,46 +1,26 @@
-```
-# HTML files that appear to be build artifacts
-*.html
-
-# Common build artifacts
+# Haskell source files
+*.hi
+*.o
+*.dyn_o
+*.dyn_hi
+# Build artifacts
 dist/
 build/
-*.o
-*.obj
-*.out
-
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Editor/IDE files
+.stack-work/
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
-*.env.*
-
+.env.*
 # Logs
 *.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Compressed files
 *.zip
 *.gz
@@ -64,4 +44,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
