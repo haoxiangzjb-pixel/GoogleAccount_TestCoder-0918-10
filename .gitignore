@@ -1,21 +1,28 @@
-```
-# Temporary files
+```gitignore
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
-
-# Logs
-*.log
-
-# Environment files
+*.log.*
+# Environment
 .env
 .env.local
-*.env.*
-
-# Editor/IDE files
+.env.*
+# Editors
 .vscode/
 .idea/
-
 # Compressed files
 *.zip
 *.gz
