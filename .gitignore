@@ -1,36 +1,3 @@
-```haskell
-# Compiled Haskell files
-*.o
-*.hi
-*.dyn_o
-*.dyn_hi
+```
 
-# Cabal and Stack build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-.stack-work/
-
-# GHCi files
-.hpc/
-.hsenv/
-.ghc.environment.*
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
 ```
