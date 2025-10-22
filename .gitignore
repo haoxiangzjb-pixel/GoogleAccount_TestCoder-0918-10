@@ -1,51 +1,81 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
+# LaTeX temporary and auxiliary files
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.ilg
+*.ind
+*.idx
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.ist
+*.fls
+*.pdf
+*.nav
+*.snm
+*.dvi
+*.ps
+*.eps
+*.bbl
+*.blg
+*.run.xml
+# Editor backups and temp files
+*.backup
+*~
+# Generated files
+*.pdf
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.ilg
+*.ind
+*.idx
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.ist
+*.fls
+*.run.xml
+# Temporary files
+*.tmp
+*.temp
+# Log files
+*.log
+# Backup files
+*.bak
+*.old
+# Environment files
 .env
 .env.local
 .env.*
-
-# Build directories
-dist/
-build/
-target/
-*.egg-info/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
+# IDE specific
 .vscode/
 .idea/
-*.swp
-*.swo
-
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Compressed files
 *.zip
 *.gz
@@ -69,13 +99,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Gradle
-.gradle/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-```
