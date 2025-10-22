@@ -1,59 +1,32 @@
-```
-# Configuration files
-*.yml
-*.yaml
-
-# Environment and sensitive files
-.env
-.env.local
-*.env.*
-
-# Logs
+.dS_Store
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Cache directories
+.vscode/
+.env
+.env.local
+.env.*
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build outputs
 dist/
 build/
 target/
-*.out
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+*.pyc
+*.class
+*.o
 *.exe
 *.dll
 *.so
 *.a
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Editor files
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Compressed files
+*.obj
+*.out
 *.zip
 *.gz
 *.tar
@@ -76,4 +49,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
