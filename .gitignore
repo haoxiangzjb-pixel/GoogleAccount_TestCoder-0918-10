@@ -1,23 +1,18 @@
-```
-# Compiled and build artifacts
+# Protocol Buffers
+*.proto
+
+# Build artifacts
+dist/
+build/
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
 
 # Dependencies
-node_modules/
 venv/
-.venv/
 .env
 .env.local
-.env.*
+.node_modules/
+.target/
 
 # Logs and temp files
 *.log
@@ -28,39 +23,8 @@ venv/
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
+*.DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# Dart/Flutter specific
-.dart_tool/
-.packages
-*.dart.js
-*.part.js
-*.g.dart
-*.freezed.dart
-*.config.dart
 
 # Compressed files
 *.zip
@@ -85,4 +49,3 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
