@@ -1,5 +1,13 @@
-```
-#Temp files
+# Hardware Description Language files
+*.v
+*.sv
+*.vhd
+*.vhdl
+# Simulation and synthesis outputs
+*.log
 *.tmp
-tmp.*
-```
+*.swp
+*.swo
+# Editors
+.vscode/
+.idea/
