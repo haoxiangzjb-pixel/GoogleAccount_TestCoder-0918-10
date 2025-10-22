@@ -1,10 +1,5 @@
-```
-# XML files (generated/temporary)
-*.xml
-
-# Logs and temp files
-*.tmp
-*.log
+# Julia-specific ignores
+*.jl~
 
 # Editor/IDE files
 .vscode/
@@ -12,34 +7,34 @@
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build artifacts
+build/
+dist/
+target/
 
-# Python
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-*.so
+lib/python*/site-packages/
 *.egg-info/
-.eggs/
-
-# Build directories
-dist/
-build/
+.installed.cfg
 *.egg
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -64,4 +59,3 @@ build/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
