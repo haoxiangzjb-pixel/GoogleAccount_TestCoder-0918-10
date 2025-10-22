@@ -1,27 +1,2 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.dvi
-*.ps
-*.pdf
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.xdv
-*.run.xml
-*.bcf
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
 ```
