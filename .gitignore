@@ -1,15 +1,52 @@
-#Compiled and build artifacts
-*.pyc
+# Python
 __pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Build
+dist/
+build/
+*.egg-info/
 *.jar
+*.war
+*.ear
+
+# Temp
+*.tmp
+*.temp
+
+# Compressed
 *.zip
 *.gz
 *.tar
@@ -32,50 +69,3 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-#Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.julia/
-.julia-*/
-.jl/
-julia-*/
-zig*/
-.gradle/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.backup
-*.rej
-*.patch
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-.coverage
-.coverage.*
-.coverage*
-
-#System files
-.DS_Store
-Thumbs.db
