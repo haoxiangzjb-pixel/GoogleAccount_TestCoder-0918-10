@@ -1,5 +1,9 @@
-(recipe_git_install.rb matches a source code pattern (.rb file), which is a Ruby source file. Since this is a source code file and there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed according to rule #6.)
-
-```ruby
-
-```
+.fenv.local
+*.html
+.vscode/
+.idea/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
