@@ -1,25 +1,29 @@
-```
-# Compiled and build artifacts
-*.beam
+```plaintext
+#Compiled and build artifacts
+*.pyc
+pycache/
 *.o
 *.obj
-
-# Dependencies
-ebin/
-deps/
-_build/
-
-# Logs and temp files
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+*.swo
+*.log.*
+#Environment
 .env
 .env.local
-*.env.*
+.env.*
+#Editors
+.vscode/
+.idea/
+#System files
+.DS_Store
+Thumbs.db
 ```
