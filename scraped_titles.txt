@@ -1,0 +1,9 @@
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
+URL: https://www.python.org
+Title: Welcome to Python.org
+--------------------------------------------------
+URL: https://httpbin.org/html
+Title: Herman Melville - Moby-Dick
+--------------------------------------------------
