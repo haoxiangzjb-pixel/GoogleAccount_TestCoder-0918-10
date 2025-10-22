@@ -1,20 +1,3 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
 
-# Image files (processed images)
-*.jpg
-*.jpeg
-*.png
-*.bmp
-*.gif
-*.webm
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
 ```
