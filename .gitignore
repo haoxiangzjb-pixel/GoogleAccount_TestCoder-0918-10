@@ -1,35 +1,66 @@
-```
-# Compiled Python files
+#Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Test files (if they follow patterns that generate temporary files)
-*.pyc
-*.pyo
-*.pyd
-
-# Coverage reports
-.coverage
-htmlcov/
-.coverage.*
-
-# Python virtual environments
+#Dependencies
+node_modules/
 venv/
 .venv/
-env/
-.ENV
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Logs
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
 *.log
-
-# Temporary files
 *.tmp
-*.temp
-*~
-```
 
-Wait, let me reconsider. The added files are just test Python files (`test_reversal_kj4x9zm.py` and `test_string_reversal_abc123.py`). These are source code files, not build artifacts or temporary files that should be ignored. There are no compiled files, dependency directories, or other artifacts in the change list that would warrant adding ignore rules.
+#Environment files
+.env
+.env.local
+.env.*
 
-```
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
 
-```
+#System files
+.DS_Store
+Thumbs.db
