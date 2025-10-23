@@ -1,44 +1,17 @@
-# Dependencies
-node_modules/
-.pnpm/
-.yarn/
-.npm/
-
-# Build artifacts
-build/
-dist/
-out/
-coverage/
-htmlcov/
-*.log
-
-# Environment files
-.env
-.env.local
-.env.*
-*.env.*
-
-# Editor and IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-*.log
-
-# Compiled files
+#Compiled and build artifacts
 *.pyc
-__pycache__/
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-
-# Compressed files
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -61,3 +34,33 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+julia-*/
+zig*/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#System and environment files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
+
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
