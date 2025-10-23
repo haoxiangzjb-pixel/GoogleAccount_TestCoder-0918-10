@@ -1,0 +1,7 @@
+Original values:
+First value: 3.14
+Second value: 2.71
+
+Swapped values:
+First value: 2.71
+Second value: 3.14
