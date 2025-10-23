@@ -1,59 +1,60 @@
-```
-# Compiled and build artifacts
+#Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
+*.swo
 *.env.*
+*.env
+.env.local
+.DS_Store
+Thumbs.db
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
-*.egg
-*.whl
-pip-log.txt
-pip-delete-this-directory.txt
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-```
+#Editors and IDEs
+.vscode/
+.idea/
+coverage/
+htmlcov/
+.coverage
