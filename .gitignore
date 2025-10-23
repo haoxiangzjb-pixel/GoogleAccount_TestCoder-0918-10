@@ -1,13 +1,47 @@
-# Julia source files
-*.jl
-# Logs and temp files
+# Environment and build artifacts
+.env
+.env.local
+*.env.*
 *.log
 *.tmp
 *.swp
-# Editors
+*.swo
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.jar
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+target/
+.gradle/
+.julia/
+.zig/
+
+# Build and distribution directories
+dist/
+build/
+htmlcov/
+coverage/
+.coverage
+.mypy_cache/
+.pytest_cache/
+
+# IDE and editor files
 .vscode/
 .idea/
-# Environment
-.env
-.env.local
-.env.*
+*.sublime-project
+*.sublime-workspace
