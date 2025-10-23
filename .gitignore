@@ -58,7 +58,7 @@ Thumbs.db
 .env.local
 .env.*
 
-#Coverage and test reports
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
