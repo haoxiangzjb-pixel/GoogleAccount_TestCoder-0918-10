@@ -1,0 +1,26 @@
+/* 旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  /* 可选：添加一些样式使元素更美观 */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+}
+
+/* 如果想要在悬停时才旋转，可以使用以下代码 */
+.hover-rotate:hover {
+  animation: rotate 2s linear infinite;
+}
