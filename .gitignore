@@ -1,36 +1,27 @@
 ```
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
 # Dependencies
-vendor/
-
-# Logs and temp files
+*.m~
+*.mat
+*.fig
 *.log
-*.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Go-specific
-*.a
-*.so
-*.dylib
-*.exe
-*.dll
-*.out
-_coverage
-
-# Distribution / packaging
+# MATLAB specific
+*.slx
+*.mdl
+*.sfx
+*.p
+*.prj
+*.m~
 .DS_Store
 Thumbs.db
 ```
