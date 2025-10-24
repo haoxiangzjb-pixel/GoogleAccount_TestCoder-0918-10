@@ -1,9 +1,1 @@
-```
-# Shell script backups/temps
-*.sh.swp
-*.sh~
-*.tmp
-
-# Logs
-*.log
-```
+Nothing to output - the added files are both C# source files (.cs) which should not be ignored according to the rules.
