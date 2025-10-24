@@ -1,4 +1,4 @@
 ```
-# Temporary data files
-*.txt
+# Configuration and compose files
+docker-compose-*.yml
 ```
