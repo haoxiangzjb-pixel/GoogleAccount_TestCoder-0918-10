@@ -1,1 +1,26 @@
-FWd7YwcWBM.ml
+```
+# Compiled Java class files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
