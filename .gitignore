@@ -1,78 +1,36 @@
 ```
-# SQL dump files
-*.sql
+# GraphQL files
+*.graphql
+
+# Cache and temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
 # Editor/IDE files
 .vscode/
 .idea/
+*.swp
 *.swo
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Python
+# Dependencies
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
 
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
+# Build artifacts
 dist/
 build/
-coverage/
-.nyc_output/
-.jest/
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.tar
-*.tar.*
-*.tgz
-*.zip
 target/
-.gradle/
-build/
-
-# C/C++
 *.o
 *.obj
 *.exe
@@ -80,54 +38,13 @@ build/
 *.so
 *.a
 *.out
-*.swp
-*~
 
-# Ruby
-*.gem
-*.rbc
-.bundle/
-.config/yardoc
-.yardoc
-Gemfile.lock
-.installed.db
-_yardoc/
-@@
-.rbx/
-spec/reports/
-test/tmp/
-test/version_tmp/
-tmp/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Go
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.dylib
-*.test
-*.prof
-*.out
-bin/
-
-# Rust
-*.o
-*.a
-*.so
-*.rlib
-*.dylib
-*.dSYM/
-target/
-
-# Julia
-*.jl.c
-*.jl.o
-*.jl.so
-.julia/
-.julia_scratch/
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -150,66 +67,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Images (if accidentally added)
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.webm
-*.svg
-*.ico
-*.tiff
-*.tif
-*.psd
-*.ai
-*.eps
-*.raw
-*.cr2
-*.nef
-*.orf
-*.sr2
-
-# Databases
-*.db
-*.db-journal
-*.sqlite
-*.sqlite3
-
-# Backup files
-*~
-*.bak
-*.backup
-*.old
-*.orig
-*.tmp
-*.temp
-
-# IDE specific
-.vs/
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-*.nib
-*~
-.DS_Store?
-.DS_Store
-ehthumbs.db
-Thumbs.db
-desktop.ini
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Thumbs.db
 ```
