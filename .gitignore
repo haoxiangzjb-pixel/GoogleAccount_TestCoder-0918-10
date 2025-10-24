@@ -1,25 +1,28 @@
 ```
 # Compiled and build artifacts
-*.fsx~
-*.fsx.interim
-
+*.class
+*.dex
+*.so
+*.aar
+*.apk
+*.jar
 # Dependencies
-.paket/
-.packages/
-bin/
-obj/
-
+libs/
+build/
+.gradle/
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
+# Environment
+.env
+.env.local
+.env.*
 # Editors
 .vscode/
 .idea/
-*.userprefs
-
-# OS generated files
+*.swp
+*.swo
+# System files
 .DS_Store
 Thumbs.db
 ```
