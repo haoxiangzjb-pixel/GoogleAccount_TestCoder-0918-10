@@ -1,32 +1,23 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.pp
 
 # Dependencies
-lib/
-libs/
-jars/
-target/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# (No dependency directories detected in changes)
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
