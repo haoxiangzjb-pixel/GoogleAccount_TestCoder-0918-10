@@ -1,32 +1,20 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Test files (if they follow naming pattern)
-*.py~test*
-*test*.py
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
 
-# Environment
+# Ansible related (if this is an Ansible project)
+*.retry
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python virtual environments
-venv/
-.venv/
+# Backup and swap files
+*.swp
+*.swo
+*~
 ```
