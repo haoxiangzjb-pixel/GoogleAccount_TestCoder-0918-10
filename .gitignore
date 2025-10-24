@@ -1,43 +1,4 @@
-```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-
-# Simulation and synthesis outputs
-sim/
-syn/
-work/
-*.out
-*.bin
-*.bit
-*.hex
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build directories
-node_modules/
-build/
-dist/
-target/
-.gradle/
-.cargo/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+```yaml
+# Configuration file for service
+service-config.yaml
 ```
