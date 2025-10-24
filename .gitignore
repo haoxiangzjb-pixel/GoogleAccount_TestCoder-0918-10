@@ -1,2 +1,12 @@
 ```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
+
+# Images (not ignored as they are part of the project output)
+# scatter_plot_9982.png is kept in version control
 ```
