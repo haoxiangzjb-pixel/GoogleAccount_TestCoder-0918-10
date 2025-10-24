@@ -1,5 +1,33 @@
 ```
-#Temp files
+# Rust build artifacts
+target/
+Cargo.lock
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+.venv/
+venv/
+env/
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# User data files
+user_data_*.json
 ```
