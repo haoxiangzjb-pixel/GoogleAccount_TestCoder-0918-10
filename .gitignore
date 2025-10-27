@@ -1,1 +1,9 @@
-Nothing to output - the added file 'hello.adb' is a source code file (.adb extension is for Ada source files) and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Web artifacts
+*.html
+
+# If this HTML file is generated/build output, consider ignoring
+# Otherwise, if it's source code, it should not be ignored
+# Based on the pattern of having a random string in the filename, treating as build artifact
+q0y8j92d8q.html
+```
