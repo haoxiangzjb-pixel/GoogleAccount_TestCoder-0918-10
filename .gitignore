@@ -1,1 +1,25 @@
-vozuQEBHnI.r
+```
+# Kubernetes and deployment
+*.yaml
+*.yml
+
+# If this is a Kubernetes project, you might want to ignore other deployment artifacts
+*.json
+*.log
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
