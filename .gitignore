@@ -1,12 +1,40 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+*.so
+*.dylib
+*.dll
+*.exe
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+.julia/
+julia-*/
+.julia_local/
+.julia_env/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+out/
 ```
