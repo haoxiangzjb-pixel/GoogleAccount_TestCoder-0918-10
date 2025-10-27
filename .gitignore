@@ -1,68 +1,54 @@
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.lib
+*.jl.a
+*.jl.obj
+*.jl.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Julia build and cache directories
+.julia/
 __pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-julia-*/
-zig*/
+*.snoop
+*.mem
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
+# Dependencies and build artifacts
+deps/
+build/
+dist/
+lib/
+bin/
+target/
+out/
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
 # Environment files
 .env
 .env.local
 .env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Coverage and test artifacts
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
+*.gcda
+*.gcno
+```
