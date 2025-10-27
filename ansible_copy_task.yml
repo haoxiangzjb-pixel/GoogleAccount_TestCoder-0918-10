@@ -1,0 +1,10 @@
+---
+# Ansible task to copy a file with a random name
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file and rename with random string
+      copy:
+        src: /path/to/source/file.txt
+        dest: "/tmp/file_{{ 999999 | random }}.txt"
+      # This will create a file with a random number between 0 and 999999 as part of the filename
