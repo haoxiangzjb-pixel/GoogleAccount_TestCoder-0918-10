@@ -1,5 +1,1 @@
-```
-# Test files
-*test*.js
-*.test.js
-```
+Nothing should be ignored based on the provided file changes. The added files ('load_and_summarize.r' and 'mHqtwUY9im.r') are R source files, which are source code files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
