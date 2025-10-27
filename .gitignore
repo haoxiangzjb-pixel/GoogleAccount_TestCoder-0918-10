@@ -1,27 +1,4 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-
-# Dependencies
-lib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Workflow files
+test-workflow-*.yml
 ```
