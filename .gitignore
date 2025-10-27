@@ -1,17 +1,6 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-*.html
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+*.php~
 
 # Logs and temp files
 *.log
