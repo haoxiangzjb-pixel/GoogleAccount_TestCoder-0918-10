@@ -1,0 +1,31 @@
+# Makefile for C++ project
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17
+TARGET = main
+SOURCES = main.cpp
+OBJECTS = $(SOURCES:.cpp=.o)
+TEST_TARGET = test
+
+.PHONY: build test clean
+
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+test: build
+	@echo "Running tests..."
+	./$(TARGET)
+	@echo "Tests completed."
+
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Cleaned build artifacts."
+
+# Additional target for creating a test executable if needed
+test_build: CXXFLAGS += -DTEST
+test_build: $(TARGET)
