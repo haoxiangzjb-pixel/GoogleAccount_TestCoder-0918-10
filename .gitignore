@@ -1,13 +1,4 @@
 ```
-# Temporary files
-*.tmp
-temp_*
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Configuration files
+*.hcl
 ```
