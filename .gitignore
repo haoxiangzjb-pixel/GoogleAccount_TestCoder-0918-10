@@ -1,4 +1,5 @@
-# Generated from file changes
-
-service-config-$(date
-service-config-a2568e40a6b0.yaml
+```
+# Configuration files
+config_*.json
+server-config.json
+```
