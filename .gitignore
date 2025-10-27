@@ -1,1 +1,7 @@
-(empty)
+```
+# Temporary files
+*.tmp
+
+# Generated HTML files
+*.html
+```
