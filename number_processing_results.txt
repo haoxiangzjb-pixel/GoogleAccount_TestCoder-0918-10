@@ -1,0 +1,7 @@
+Original numbers: [1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 15; 20; 25; 30]
+Even numbers: [2; 4; 6; 8; 10; 20; 30]
+Squared numbers: [1; 4; 9; 16; 25; 36; 49; 64; 81; 100; 225; 400; 625; 900]
+Sum: 145
+Average: 10.36
+Max: Some 30
+Min: Some 1
