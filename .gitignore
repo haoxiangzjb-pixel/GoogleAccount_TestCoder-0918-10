@@ -1,36 +1,32 @@
 ```
 # Compiled and build artifacts
+*.ji
 *.o
 *.obj
 *.out
 
 # Dependencies
-vendor/
+.julia/
+*.julia/
+julia-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Go-specific
-*.a
-*.so
-*.dylib
-*.exe
-*.dll
-*.out
-_coverage
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
 # Distribution / packaging
-.DS_Store
-Thumbs.db
+dist/
+build/
+*.tar.gz
+*.zip
 ```
