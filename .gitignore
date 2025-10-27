@@ -1,3 +1,4 @@
 ```
-*.html
+# Generated from file changes
+*.proto
 ```
