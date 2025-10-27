@@ -1,39 +1,10 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-*.hcr
-*.dyn_o
-*.dyn_hi
-*.so
-*.dll
-*.exe
-
-# Dependencies
-.cabal-sandbox/
-.dist-newstyle/
-cabal-dev/
-*.o
-*.hi
-*.chi
-*.chs
-*.hcr
-*.dyn_o
-*.dyn_hi
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.sh.swp
+*.sh~
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Shell script temp files
+*.bOnR19YCYT.sh
+tmp.*
 ```
