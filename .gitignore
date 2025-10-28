@@ -1,1 +1,4 @@
-(image files should not be added to .gitignore, and the other files are source/config files that should not be ignored)
+```
+# Compiled and build artifacts
+*.r
+```
