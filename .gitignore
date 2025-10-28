@@ -1,10 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmp.*
-
-# Go-specific ignores
-*.mod
-*.sum
-*.go~
-```
+Nothing to output - the added file 'RandomController.cs' is a source code file and should not be ignored.
