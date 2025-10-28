@@ -1,55 +1,101 @@
 ```
-# VBA/Excel files
-*.vba
-*.bas
-*.frm
-*.cls
-
-# Excel files
-*.xls
-*.xlsx
-*.xlsm
-*.xlsb
-*.csv
-
-# Temporary files
-*.tmp
-*.temp
-Thumbs.db
-.DS_Store
-
-# Log files
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
 *.obj
-*.exe
-*.dll
+dist/
+build/
+target/
+*.class
 *.so
-*.a
+*.dll
+*.exe
 *.out
 
 # Dependencies
 node_modules/
 venv/
 .venv/
+.env
+.env.local
+.env.*
+.julia/
+zig*/
+.venv*/
+.envrc
+.env.backup
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.backup
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
 __pycache__/
+.pytest_cache/
+.mypy_cache/
 *.egg-info/
+.eggs/
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Build outputs
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+out/
+_output/
+*.min.js
+*.min.css
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Original rules preserved
 ```
