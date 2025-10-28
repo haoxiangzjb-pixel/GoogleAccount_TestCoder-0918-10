@@ -1,4 +1,8 @@
 ```
-# Build system files
-*.mk
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
 ```
