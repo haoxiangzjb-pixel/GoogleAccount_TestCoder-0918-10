@@ -1,4 +1,25 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present, so no ignores needed
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+*.a
+*.dylib
+*.zip
+
+# Dependencies
+.Rproj.user/
+.Rhistory
+.RData
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rapp.history
+.Rprofile
 ```
