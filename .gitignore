@@ -1,56 +1,25 @@
 ```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
 *.obj
-*.exe
-*.dll
-*.nupkg
-*.cache
-*.log
 
 # Dependencies
-packages/
-node_modules/
-bower_components/
+.venv/
+venv/
 
-# Build results
-Debug/
-Release/
-bin/
-obj/
-out/
-
-# Visual Studio
-.vs/
-*.userprefs
-TestResults/
-
-# Rider
-.idea/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*~
+# Editors
+.vscode/
+.idea/
 ```
-
-Wait, let me reconsider this. The only added file is a C# source file (.cs), which is source code and should not be ignored. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list.
-
-(empty — output nothing)
