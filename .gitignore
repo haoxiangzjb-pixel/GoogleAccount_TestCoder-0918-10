@@ -1,81 +1,48 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
+```
+# Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dll
+*.exe
 *.out
-*.class
-*.jar
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
-#Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.julia/
-.julia-*/
-.jl/
-julia-*/
-zig*/
-.gradle/
+# Dependencies
+mex/
+build/
+dist/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.backup
-*.rej
-*.patch
 
-#Environment files
-.env
-.env.local
-.env.*
-
-#Editors and IDEs
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.log
-*.tmp
 
-#Coverage and test artifacts
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
 .coverage
-.coverage.*
-.coverage*
 
-#System files
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# System files
 .DS_Store
 Thumbs.db
+```
