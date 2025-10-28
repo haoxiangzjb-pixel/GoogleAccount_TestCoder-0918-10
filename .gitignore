@@ -1,1 +1,13 @@
-Nothing to output - the added files (backup_script.sh, test_file.txt) are regular source/config files that should not be ignored.
+```
+# Thrift generated files
+*.py
+*.js
+*.java
+*.go
+*.cpp
+*.rb
+*.php
+*.c
+*.h
+gen-*/
+```
