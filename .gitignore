@@ -2,67 +2,42 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.pyc
-__pycache__/
-*.class
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Build directories
+*.hi
+*.dyn_o
+*.chi
+*.chs.h
+*.hsc.h
+*.o-boot
+*.hi-boot
 dist/
 build/
-target/
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-
+cabal-dist/
+.stack-work/
+# Dependencies
+.venv/
+venv/
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
+# Environment
+.env
+.env.local
+.env.*
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
-
-# OS
-.DS_Store
-Thumbs.db
+*.tix
+*.mix
+# Documentation
+doc/
+.hpc/
+# Distribution
+*.tar.gz
+*.zip
 ```
