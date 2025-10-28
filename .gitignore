@@ -1,39 +1,17 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-max_finder
-
-# Text output files
-*.txt
+*.pl~
 
 # Logs and temp files
 *.tmp
 *.log
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
 ```
