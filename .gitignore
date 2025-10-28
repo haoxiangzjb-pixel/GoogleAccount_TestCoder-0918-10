@@ -1,40 +1,11 @@
 ```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-
-# Temp files
+# Temporary files
 *.tmp
-*.temp
-*.bak
-*.backup
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Docker-related
+Dockerfile.*
+*.dockerfile
 
-# System files
-.DS_Store
-Thumbs.db
-
-# LaTeX build artifacts
-*.fdb_latexmk
-*.fls
-*.xdv
-*.synctex(busy)
+# Logs
+*.log
 ```
