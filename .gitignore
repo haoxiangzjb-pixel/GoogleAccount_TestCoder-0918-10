@@ -1,1 +1,16 @@
-(array_iteration_9384.rb is a source code file, and there are no build artifacts, dependencies, or temp files in the changes, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+.nimble/
+nimcache/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
