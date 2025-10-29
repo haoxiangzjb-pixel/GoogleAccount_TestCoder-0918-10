@@ -1,43 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
-*.chi
-*.chs.h
-*.hsc.h
-*.o-boot
-*.hi-boot
-dist/
-build/
-cabal-dist/
-.stack-work/
-# Dependencies
-.venv/
-venv/
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.tix
-*.mix
-# Documentation
-doc/
-.hpc/
-# Distribution
-*.tar.gz
-*.zip
+# Query files (auto-generated)
+query_*.sql
 ```
