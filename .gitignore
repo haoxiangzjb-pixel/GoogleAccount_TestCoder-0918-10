@@ -1,1 +1,41 @@
-Nothing should be ignored based on the provided file changes. The added files (`mi12w0b00n.rb` and `temp_filename.txt`) are source/config files and temporary files that don't match common ignore patterns that would warrant adding to .gitignore.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+bin/
+```
