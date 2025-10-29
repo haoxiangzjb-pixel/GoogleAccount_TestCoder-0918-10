@@ -1,35 +1,23 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.serverless-*.yml
-
-# Environment
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+traffic_light_sim
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -39,21 +27,15 @@ target/
 .DS_Store
 Thumbs.db
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
 
 # Compressed files
 *.zip
@@ -74,8 +56,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
