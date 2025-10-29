@@ -1,1 +1,29 @@
-Nothing needs to be added to .gitignore for this change list. The added file `redis_script_tmhq8hjq.py` is a Python source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+dist/
+build/
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Generated files
+*xime*.js
+```
