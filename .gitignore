@@ -1,2 +1,12 @@
 ```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Ruby specific
+*.rb~
+
+# General temp file pattern
+tmp.*
 ```
