@@ -1,11 +1,28 @@
-# Configuration files
-*.toml
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Build outputs
+dist/
+build/
+out/
+```
