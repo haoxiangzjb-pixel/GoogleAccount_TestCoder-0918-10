@@ -1,5 +1,4 @@
-(person_class.rb is a source file, so no ignores needed)
-
-```ruby
-
+```
+__pycache__/
+*.pyc
 ```
