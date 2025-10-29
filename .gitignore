@@ -1,4 +1,19 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Log files
+*.log
+
+# Perl compiled files
+*.plc
+
+# Temporary and generated files
+*.tmp
+*.temp
+
+# Error and summary files
+error_summary_*.txt
+
+# Backup files
+*~
+*.bak
+*.backup
 ```
