@@ -1,75 +1,18 @@
 ```
-# Perl-specific ignores
-*.pl~
-*.plx~
-perl-*/.build/
-perl-*/blib/
-perl-*/_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
 # System files
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Node.js (if present)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dist/
-build/
-
-# Java/Gradle (if present)
-*.class
-*.jar
-*.war
-*.ear
-*.o
-*.so
-*.dll
-*.exe
-target/
-.gradle/
-build/
-
-# C/C++ (if present)
-*.o
-*.a
-*.so
-*.dll
-*.exe
-*.out
-*.obj
 
 # Compressed files
 *.zip
@@ -94,51 +37,4 @@ build/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-env.bak/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-
-# Rust (if present)
-target/
-Cargo.lock
-
-# Go (if present)
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.out
-*.obj
-
-# Ruby (if present)
-*.gem
-*.rbc
-.bundle/
-.coverage
-Gemfile.lock
-
-# Julia (if present)
-julia-*/
-
-# Zig (if present)
-zig*/
-
-# Other common ignores
-.DS_Store
-ehthumbs.db
-Icon?
-Thumbs.db
-*.swp
-*~
 ```
