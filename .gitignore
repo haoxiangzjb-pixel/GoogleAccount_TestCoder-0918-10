@@ -1,7 +1,10 @@
 ```
-# Environment and config files
-.env
+# Temporary files
+*.tmp
+
+# Environment files
 .env.local
-.env.*
-config/
+
+# Docker
+docker-compose-*.yml
 ```
