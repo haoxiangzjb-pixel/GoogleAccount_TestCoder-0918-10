@@ -1,81 +1,24 @@
 ```
-# GraphQL files
-*.graphql
-
-# Temporary/Generated files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
+# Dart tooling
+.dart_tool/
+# Dependency lock file
+pubspec.lock
 # Environment files
 .env
 .env.local
 *.env.*
-
-# Editor/IDE files
+# Logs
+*.log
+# Temporary files
+*.tmp
+*.swp
+# IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Dependency directories
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-
+*.iml
+*.ipr
+*.iws
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-zig*/
-julia-*/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
