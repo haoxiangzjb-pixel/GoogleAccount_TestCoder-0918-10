@@ -1,27 +1,30 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Django
-*.sqlite3
-*.sqlite3-journal
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+*.o
+*.obj
 
 # Dependencies
-.venv/
-venv/
-env/
-ENV/
+.rebar3/
+_build/
+deps/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 ```
