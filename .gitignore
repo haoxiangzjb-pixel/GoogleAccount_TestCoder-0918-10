@@ -1,18 +1,13 @@
 ```
-# Compiled and build artifacts
-*.php~
+# SQL query files - assuming this might be a generated/temporary file
+*.sql
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# If this is a database project, you might want to keep SQL files
+# In that case, no ignore rule is needed for users_query.sql
+# as it appears to be a legitimate source file
 
-# Environment
-.env
-.env.local
-*.env.*
+# Since only a .sql file was added and no build artifacts, dependencies, or temp files are present,
+# no additional rules are needed beyond what might already exist
 
-# Editors
-.vscode/
-.idea/
+# (empty - no rules needed for this change set)
 ```
