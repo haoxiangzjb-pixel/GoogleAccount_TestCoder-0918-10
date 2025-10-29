@@ -1,21 +1,9 @@
 ```
-# Compiled and build artifacts
-*.js
+# Zig toolchain
+zig-*/
 
 # Dependencies
-node_modules/
+zig-linux-x86_64-0.13.0/
 
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
+zig.tar.xz
