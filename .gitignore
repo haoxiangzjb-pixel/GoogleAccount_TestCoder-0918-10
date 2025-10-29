@@ -1,1 +1,41 @@
-Nothing should be ignored based on the provided file changes, as they are all source code files (.py) and a data file (.json).
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.hie
+*.dump-hi
+*.dyn_o
+*.dyn_hi
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+.hie-bios/
+.hie/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
