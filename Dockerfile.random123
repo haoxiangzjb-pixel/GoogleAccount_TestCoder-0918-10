@@ -1,0 +1,10 @@
+FROM ubuntu:latest
+
+# Create a volume to store application data
+VOLUME ["/app/data"]
+
+# Set working directory
+WORKDIR /app
+
+# Example command to run when container starts
+CMD ["bash"]
