@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_12345.ts` is a TypeScript source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# Temp files
+*.tmp
+swap_result_*.txt
+custom_swap_result.txt
+
+# Backup/swp files
+*.swp
+*.swo
+```
