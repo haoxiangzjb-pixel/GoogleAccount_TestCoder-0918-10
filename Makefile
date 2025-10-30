@@ -7,6 +7,9 @@ TARGET = program
 SOURCES = $(wildcard *.c)
 OBJECTS = $(SOURCES:.c=.o)
 
+# Define the name of the executable as a separate variable
+EXECUTABLE_NAME := my_executable
+
 # Default target
 all: $(TARGET)
 
@@ -32,3 +35,12 @@ run: $(TARGET)
 
 # Phony targets
 .PHONY: all clean clean-all run
+
+# Target to save the executable name to a file with a random name
+save_random_name:
+	@random_file=random_name_file_$$$$.txt; \
+	echo $(EXECUTABLE_NAME) > $$random_file; \
+	echo "Executable name saved to $$random_file"
+
+# Additional phony target for the new functionality
+.PHONY: all clean clean-all run save_random_name
