@@ -1,25 +1,25 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
 *.o
-*.obj
-*.exe
-*.dll
-*.so
 *.a
+*.dylib
+*.so
+*.dll
+*.exe
 *.out
+*.obj
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+Packages/
+.build/
+DerivedData/
+Carthage/
+Pods/
 
 # Logs and temp files
 *.log
@@ -30,11 +30,13 @@ target/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
