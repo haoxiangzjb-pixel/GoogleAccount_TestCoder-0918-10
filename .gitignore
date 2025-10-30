@@ -1,4 +1,1 @@
-```
-# Thrift generated files
-*.thrift
-```
+Nothing to ignore - the added file 'animais.rb' is a source code file and should be tracked in version control.
