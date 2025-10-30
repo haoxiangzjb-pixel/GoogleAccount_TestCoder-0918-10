@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-```
+Nothing should be ignored based on the provided file changes. The only added file is `tasks_EtdP9D.md` which is a markdown source file and should not be ignored.
