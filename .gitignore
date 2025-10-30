@@ -1,22 +1,17 @@
+```
 # Compiled and build artifacts
-*.so
-*.dll
-*.exe
-*.out
-*.a
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.dylib
-*.jar
-
-# Dependencies and package directories
-julia-*/
-node_modules/
-venv/
-.venv/
-__pycache__/
 dist/
 build/
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 target/
 .gradle/
 .mypy_cache/
@@ -28,16 +23,27 @@ target/
 *.swp
 *.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Compressed files
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Common compressed files
 *.zip
 *.gz
 *.tar
@@ -60,3 +66,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
