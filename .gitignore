@@ -1,4 +1,6 @@
 ```
-# Generated from file changes
-*.proto
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 ```
