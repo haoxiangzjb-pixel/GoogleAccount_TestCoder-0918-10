@@ -1,7 +1,43 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.dll
+*.exe
 
-# If these are build artifacts or temporary files, ignore them
-# Otherwise, SQL files should typically be versioned as source code
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
+
+# General build directories
+build/
+dist/
+target/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
