@@ -1,29 +1,43 @@
 ```
-# Temp files
+# Compiled files
+*.pp
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Editors/IDE
+# Editors
 .vscode/
 .idea/
 
-# Backup files
-*~
-*.bak
-*.backup
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+dist/
+build/
 
 # Compressed files
 *.zip
@@ -48,7 +62,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# The specific backup script file
-tmp.nFGZ2yoC63_backup_script.sh
 ```
