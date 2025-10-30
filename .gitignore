@@ -1,25 +1,19 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-ebin/
-_build/
-deps/
-
-# Dependencies
-rebar3/
-.erlang.cookie
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Editors
 .vscode/
 .idea/
 *.swp
-*~
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
