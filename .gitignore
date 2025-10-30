@@ -1,1 +1,29 @@
-Nothing to output - the added file 'hello.adb' is a source code file (.adb extension is for Ada source files) and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.zig/
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
