@@ -1,4 +1,8 @@
-```
-# Compiled and build artifacts
-*.ex
+```yaml
+# Configuration and deployment files
+*.yaml
+*.yml
+
+# Kubernetes/Ingress related
+ingress.yaml
 ```
