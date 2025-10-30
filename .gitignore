@@ -1,10 +1,11 @@
 ```
-# Temporary files
-*.tmp
-*.sh.swp
-*.sh~
+# HTML files (if generated)
+*.html
 
-# Shell script temp files
-*.bOnR19YCYT.sh
-tmp.*
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
