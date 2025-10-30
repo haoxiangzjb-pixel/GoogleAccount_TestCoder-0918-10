@@ -1,30 +1,35 @@
-# Assembly files
-*.asm
-*.s
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-# Logs and temp files
-*.log
+```
+# VBA/Office files
+*.vba
+*.bas
+*.xlsm
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.ppt
+*.pptx
+
+# Backup and temp files
 *.tmp
-*.swp
-*.swo
-# Editors
-.vscode/
-.idea/
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
 # Dependencies
 node_modules/
 venv/
 .venv/
+__pycache__/
+*.egg-info/
 dist/
 build/
 target/
@@ -33,6 +38,25 @@ target/
 .pytest_cache/
 coverage/
 htmlcov/
+*.coverage
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
 # Compressed files
 *.zip
 *.gz
@@ -56,13 +80,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-# System files
-.DS_Store
-Thumbs.db
-# Image files
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.webm
+```
