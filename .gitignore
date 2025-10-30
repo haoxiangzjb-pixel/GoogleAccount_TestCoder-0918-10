@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `LoginFormComponent.vue`, which is a source code file and should not be ignored.
+Nothing to output - the added files are PHP source files (.php) which should not be ignored according to the rules.
