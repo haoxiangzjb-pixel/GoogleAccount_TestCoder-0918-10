@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.js
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file `mysql_connect_8d9f3b2a.php` is a PHP source code file that should be tracked in version control, and there are no build artifacts, dependency directories, or temporary files in the changes that would warrant adding ignore rules.
