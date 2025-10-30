@@ -1,27 +1,19 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.d
-*.so
-*.dll
-*.exe
-
-# Dependencies
-*.lib
-*.a
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-
-# Ada-specific build artifacts
-obj/
-exec/
 ```
