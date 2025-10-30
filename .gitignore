@@ -1,8 +1,12 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.lock
 
 # Logs and temp files
 *.log
@@ -13,10 +17,8 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Database/query files
-*.sql
+# Environment
+.env
+.env.local
+.env.*
 ```
