@@ -1,1 +1,17 @@
-(circle_area_1234.lua is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+.nimble/
+nimcache/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+```
