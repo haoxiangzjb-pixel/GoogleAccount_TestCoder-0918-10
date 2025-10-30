@@ -1,4 +1,8 @@
 ```
-# Configuration files
-*.toml
+# Executables and build artifacts
+manipulate_string
+*.nim
+
+# Output files
+*.txt
 ```
