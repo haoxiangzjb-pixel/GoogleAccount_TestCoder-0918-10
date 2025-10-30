@@ -1,4 +1,26 @@
-# Generated from file changes
+```
+# Compiled files
+*.pl~
 
-service-config-$(date
-service-config-a2568e40a6b0.yaml
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+\#*\#
+```
