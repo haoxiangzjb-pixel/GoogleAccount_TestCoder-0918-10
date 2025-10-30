@@ -1,6 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Perl specific
+*.pl~
+*.plx~
+*~
+
+# Generated parser results
+parsed_result_*.pl
 ```
