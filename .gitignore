@@ -1,25 +1,9 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Erlang/OTP
-.eunit/
-.coverage/
-.erlang.cookie
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 ```
