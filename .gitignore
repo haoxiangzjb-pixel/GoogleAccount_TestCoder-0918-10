@@ -1,25 +1,5 @@
-# TypeScript files
-*.ts
-*.js
-*.map
-
-# Dependencies
-node_modules/
-
-# Build artifacts
-dist/
-build/
-
-# Logs and temp files
-*.log
+```
+# Temp files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+*.thrift
+```
