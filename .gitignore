@@ -1,7 +1,1 @@
-```
-# JSON files that appear to be build artifacts or temporary files
-*.json
-
-# If these are API response files, they might be temporary
-api_response.json
-```
+(empty)
