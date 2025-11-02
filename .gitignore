@@ -1,17 +1,42 @@
-```
-# Temporary files
-*.tmp
-*.temp
+```r
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+*.[0-9].Rout
+*.Rout.save
+*.Rcheck/
+*.tar.gz
+*.tar.xz
+*.zip
 
-# Log files
+# Compiled and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+inst/lib/
+vignettes/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.Renviron
+.Rprofile
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Editors
+.Rproj.user/
 ```
