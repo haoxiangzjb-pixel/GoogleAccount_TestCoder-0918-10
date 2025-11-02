@@ -1,20 +1,30 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
 *.o
 *.obj
+*.mod
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-deps/
-_build/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -23,4 +33,9 @@ _build/
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
