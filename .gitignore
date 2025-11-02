@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source/config file (.pp Puppet manifest) without any build artifacts, dependencies, or temp files.
+```
+# Compiled and build artifacts
+*.fs
+```
