@@ -1,22 +1,41 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m~
+*.m.bak
+*.m.swp
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Test files
-test_*.py
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
+```
+
+Wait, I need to reconsider. The files added are `.m` files (MATLAB files), which are source code files. Looking at the rules again:
+
+- If the change list contains ONLY source or config files and NO build artifacts, dependencies, or temp files — output an EMPTY .gitignore
+
+The added files `5xgchu46h0.m` and `solve_linear_system.m` are MATLAB source files, which are source code files. There are no build artifacts, dependencies, or temp files in the changes.
+
+```
+
 ```
