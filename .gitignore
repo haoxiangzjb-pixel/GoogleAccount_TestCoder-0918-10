@@ -1,4 +1,26 @@
-```markdown
-# No build artifacts, dependencies, or temporary files detected
-# Only markdown files added, no ignores needed
+```
+# HTML files (if they are build artifacts)
+*.html
+
+# Common temp files
+*.tmp
+*.temp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
