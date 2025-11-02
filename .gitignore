@@ -1,5 +1,8 @@
-(button-style-5678.css is a source file, so no .gitignore rules needed)
-
-```css
-
+```
+# VBA files are source code - not ignoring them
+# Only standard office files like .DS_Store, .tmp, etc. would be ignored
+.DS_Store
+*.tmp
+*.log
+Thumbs.db
 ```
