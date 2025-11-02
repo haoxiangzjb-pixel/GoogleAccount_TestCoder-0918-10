@@ -1,10 +1,1 @@
-```
-# Temporary files
-*.tmp
-
-# Environment files
-.env.local
-
-# Docker
-docker-compose-*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'JxmXCDLq.ml' appears to be a source code file (likely OCaml or similar), which should not be ignored according to the rules.
