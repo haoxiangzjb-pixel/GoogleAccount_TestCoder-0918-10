@@ -1,1 +1,66 @@
-Nothing to output - the change list contains only a source code file (.cs) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.jar
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Package manager
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Java/Kotlin
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+dist/
+
+# Gradle
+.gradle/
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
