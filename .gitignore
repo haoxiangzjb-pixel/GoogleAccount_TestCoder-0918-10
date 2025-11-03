@@ -1,1 +1,22 @@
-Nothing to output - the added files are both Python source files (.py) which should not be ignored.
+```
+# PHP compiled files
+*.php~
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
