@@ -1,1 +1,21 @@
-Nothing to output - the added files are PHP source files (.php) which should not be ignored according to the rules.
+```
+# Compiled Java files
+*.class
+
+# Dependencies
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
