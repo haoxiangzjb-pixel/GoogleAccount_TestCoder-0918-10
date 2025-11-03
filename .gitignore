@@ -1,1 +1,10 @@
-Nothing needs to be added to .gitignore for this change list. The added file `gcf_hqmlekov.js` is a source code file that should be tracked in version control.
+```
+# Compiled Ada files
+*.ali
+*.o
+
+# Executable files
+ada_procedure
+procedure
+Ada_Procedure
+```
