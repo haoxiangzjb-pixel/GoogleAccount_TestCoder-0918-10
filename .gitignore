@@ -1,35 +1,22 @@
 ```
 # Compiled and build artifacts
-*.css.map
-*.min.css
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
+*.pl~
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-bower_components/
-
-# Build outputs
-dist/
-build/
-coverage/
-target/
+# System files
 .DS_Store
 Thumbs.db
 ```
