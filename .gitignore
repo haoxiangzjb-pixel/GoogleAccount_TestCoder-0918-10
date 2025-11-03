@@ -1,31 +1,24 @@
 ```
-# Database files
-*.db
+# SQL query files (build artifacts)
+*.sql
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-env/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
+*.log
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
