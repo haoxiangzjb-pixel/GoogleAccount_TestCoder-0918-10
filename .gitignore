@@ -1,4 +1,6 @@
 ```
-# Generated from file changes
-*.proto
+# Generated rules based on file changes
+*.ts
+
+# Preserve any existing rules here if needed
 ```
