@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'ApiService_Aw5xsztG.ts' is a TypeScript source file that should be tracked in version control.
+```
+# Deployment artifacts
+*.yaml
+```
