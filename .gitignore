@@ -1,18 +1,56 @@
+```
 # Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
-*.out
-*.exe
-*.dll
 *.so
-*.a
-*.bin
-*.bundle
+*.dll
+*.exe
+*.class
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -32,68 +70,4 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Dependencies
-node_modules/
-.npm/
-.pnpm/
-.yarn/
-.venv/
-venv/
-.env/
-.env.local
-.env.
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-julia-*/
-zig*/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-*.backup
-*.bak
-*~
-
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs_vista.db
-Desktop.ini
-.AppleDouble
-.LSOverride
-._*
-.Spotlight-V100
-.Trashes
-Icon?
-._*
-.DS_Store
-.Spotlight-V100
-.Trashes
-.AppleDouble
-.LSOverride
-._*
-
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-.coverage.*
-.coverage.*
-.pytest_cache/
-.mypy_cache/
-.pytest_cache/
-
-# Build and distribution directories
-out/
-release/
-install/
-*.log
-*.tmp
+```
