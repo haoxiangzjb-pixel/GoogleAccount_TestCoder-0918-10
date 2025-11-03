@@ -1,21 +1,4 @@
-```
-# System files
-Thumbs.db
-.DS_Store
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# PowerShell specific
-*.ps1~
-*.psc1~
+```toml
+# Configuration files
+*.toml
 ```
