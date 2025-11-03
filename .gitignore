@@ -1,9 +1,23 @@
 ```
-# Zig toolchain
-zig-*/
+# Compiled Python files
+__pycache__/
+*.pyc
 
-# Dependencies
-zig-linux-x86_64-0.13.0/
+# Environment files
+*.env
+*.env.local
+*.env.*
 
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
-zig.tar.xz
