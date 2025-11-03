@@ -1,13 +1,44 @@
 ```
-# SQL query files - assuming this might be a generated/temporary file
-*.sql
+# Configuration and compose files
+*.yml
+*.yaml
 
-# If this is a database project, you might want to keep SQL files
-# In that case, no ignore rule is needed for users_query.sql
-# as it appears to be a legitimate source file
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Since only a .sql file was added and no build artifacts, dependencies, or temp files are present,
-# no additional rules are needed beyond what might already exist
+# Logs
+*.log
 
-# (empty - no rules needed for this change set)
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
 ```
