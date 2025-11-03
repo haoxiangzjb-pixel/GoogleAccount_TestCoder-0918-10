@@ -1,74 +1,65 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
+# Compiled files
+*.csproj.user
+*.useros
+*.suo
+*.user
+*.userprefs
+*.cache
+*.pidb
+*.idb
+*.pdb
+*.mdb
 *.exe
 *.dll
 *.so
-*.a
-*.out
+*.dylib
+*.nupkg
+*.snupkg
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+.vs/
+.vscode/
+*.user
+*.useros
+*.suo
+*.userprefs
+*.cache
+*.pidb
+*.idb
+*.pdb
+*.mdb
+
+# Environment specific
 .env
 .env.local
-*.env.*
+.env.dev
+.env.production
+.env.*
+local.settings.json
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+desktop.ini
+$RECYCLE.BIN/
 ```
