@@ -1,22 +1,7 @@
-```bash
-# Temporary and backup files
-*.tmp
-*.bak
-*.swp
-*~
-
-# Shell script backups
-*.sh.bak
-*.sh~
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Backup files
-backup_*.sh
-*DjqIM9OGna.sh*
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+memory_access
 ```
