@@ -1,38 +1,40 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Configuration and template files
+*.yaml
+*.yml
 
-# Dependencies
-.venv/
-venv/
-pip-wheel-metadata/
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Coverage reports
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
 .coverage
-htmlcov/
 coverage/
+htmlcov/
 
 # Build artifacts
 dist/
 build/
-*.egg-info/
+target/
 ```
