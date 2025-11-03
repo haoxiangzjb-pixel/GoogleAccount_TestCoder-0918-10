@@ -1,47 +1,43 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-out/
-node_modules/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Coverage
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
-# Dependencies
-.pnp.*
-.pnp.js
-.yarn/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
+# Python cache
 .mypy_cache/
+.pytest_cache/
 
-# System files
-.DS_Store
-Thumbs.db
-*.tmp
-*.temp
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
 
 # Compressed files
 *.zip
