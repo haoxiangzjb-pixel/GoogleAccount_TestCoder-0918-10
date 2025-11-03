@@ -1,2 +1,15 @@
 ```
+# Julia installation
+julia-*/
+
+# Julia compiled files
+*.ji
+*.so
+
+# Data files
+*.npz
+*.pkl
+
+# Archives
+*.tar.gz
 ```
