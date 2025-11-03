@@ -1,39 +1,27 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# SQL query files (if generated)
+*.sql
 
-# Dependencies
-target/
-.gradle/
-lib/
-deps/
+# Database files
+*.db
+*.sqlite
+*.sqlite3
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+*.temp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build and distribution
-build/
-dist/
-out/
-
-# Package manager
-node_modules/
-__pycache__/
-*.egg-info/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
