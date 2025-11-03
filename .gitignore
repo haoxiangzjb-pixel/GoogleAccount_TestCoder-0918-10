@@ -1,9 +1,1 @@
-```
-*.tmp
-*.log
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored based on the provided file changes, as only a source code file (HelloJava.java) was added without any build artifacts, dependencies, or temporary files.
