@@ -1,5 +1,12 @@
-# Database migration files
-*.sql
+```
+# Compiled and build artifacts
+*.mod
+*.o
+*.obj
+*.out
+
+# Dependencies
+build/
 
 # Logs and temp files
 *.log
@@ -9,8 +16,4 @@
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-.env.*
+```
