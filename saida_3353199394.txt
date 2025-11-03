@@ -1,0 +1,7 @@
+Recebido texto: 'Olá, Rust!'
+Recebido número: 42
+Recebido booleano: true
+Recebido valor nulo
+Recebido texto: 'Mundo!'
+Recebido número: -7
+Recebido booleano: false
