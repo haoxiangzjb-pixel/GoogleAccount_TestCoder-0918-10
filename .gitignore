@@ -1,0 +1,29 @@
+```
+# Compiled and build artifacts
+*.class
+*.jar
+libs/
+build/
+target/
+
+# Dependencies
+.gradle/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# JVM/Java specific
+hs_err_pid*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
