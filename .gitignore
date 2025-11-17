@@ -1,5 +1,2 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-```
+**/*.json
+*.json
