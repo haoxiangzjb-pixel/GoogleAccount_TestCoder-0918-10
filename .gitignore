@@ -1,9 +1,27 @@
-```
-# Compiled and build artifacts
-*.sol~
+```julia
+# Julia-specific ignores
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
+.coverage/
+docs/build/
 
 # Dependencies
-node_modules/
+deps/
+test/
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -13,9 +31,20 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+```
+
+Wait, I need to reconsider this. The only file added is `solve_quadratic.jl` which appears to be a source code file. Let me check if there are any build artifacts or temporary files in the change list...
+
+Looking at the input again, only `solve_quadratic.jl` was added, which is a Julia source file. No build artifacts, dependencies, or temp files were mentioned in the changes.
+
+Since only a source code file was added, and no build artifacts or temporary files are present in the change list, the output should be empty.
+
+```julia
+
 ```
