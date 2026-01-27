@@ -1,1 +1,51 @@
-Nothing should be ignored based on the provided file changes. The added file 'oCaDE.pl' appears to be a Perl source code file, which should be tracked in version control.
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.part.js
+*.dill
+*.snapshot
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.pub/
+.buildlog
+.packages
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+build/
+bin/
+
+# Cache
+.dart_tool/
+.credo.exs.swp
+mix/
+deps/
