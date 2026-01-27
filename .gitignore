@@ -1,1 +1,46 @@
-(empty — output nothing)
+```
+# OCaml specific ignores
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.annot
+*.spot
+*.spit
+*.exe
+*.byte
+*_omp
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.opt
+
+# Build artifacts
+_build/
+_dune/
+.dune/
+dune-workspace
+dune-project
+
+# OPAM
+.opam/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+```
