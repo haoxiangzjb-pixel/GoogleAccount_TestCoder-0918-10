@@ -1,21 +1,44 @@
 ```
-# Compiled and build artifacts
-*.sol~
+# Configuration files
+*.env
+*.env.local
+*.env.*
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
+# Backup files
+*~
+*.bak
+*.backup
+
+# Compression and archives
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
