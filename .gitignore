@@ -1,2 +1,1 @@
-**/*.json
-*.json
+Nothing should be ignored in this case, as only a Python source file (`lambda_424g4zxs.py`) was added without any build artifacts, dependencies, or temporary files.
