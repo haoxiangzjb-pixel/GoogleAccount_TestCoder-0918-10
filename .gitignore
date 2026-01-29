@@ -1,21 +1,9 @@
 ```
-# Compiled and build artifacts
-*.sol~
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment variables
 .env
 .env.local
-*.env.*
+.env.*
+
+# Configuration files with random naming pattern
+config_*.ini
 ```
