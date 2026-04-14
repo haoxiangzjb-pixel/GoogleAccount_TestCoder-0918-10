@@ -1,1 +1,29 @@
-(groovy_10200_interpolated.groovy is a source code file, so nothing needs to be added to .gitignore)
+# Dart/Flutter build outputs
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies cache
+pubspec.lock
