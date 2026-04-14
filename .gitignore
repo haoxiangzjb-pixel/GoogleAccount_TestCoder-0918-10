@@ -1,1 +1,34 @@
-Nothing needs to be added to .gitignore for this change. The file `memory_check.sh` is a shell script source file that should be tracked in version control.
+```
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
+# General temp files
+*.tmp
+*.bak
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+vendor/
+node_modules/
+composer.lock
+
+# Build artifacts
+dist/
+build/
+```
