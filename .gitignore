@@ -1,4 +1,4 @@
 ```
-# Build system
-Makefile
+# SQL query files
+*.sql
 ```
