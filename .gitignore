@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'oCaDE.pl' appears to be a Perl source code file, which should be tracked in version control.
+*.proto
