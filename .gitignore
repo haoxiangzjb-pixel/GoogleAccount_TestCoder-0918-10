@@ -1,1 +1,39 @@
-(groovy_10200_interpolated.groovy is a source code file, so nothing needs to be added to .gitignore)
+# Dart-specific ignores
+.dart_tool/
+.packages
+*.dart.js
+*.part.js
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# Build outputs
+build/
+bin/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.temp
+
+# Coverage
+coverage/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
