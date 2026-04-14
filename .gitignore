@@ -1,17 +1,4 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Generated from file changes
+*.thrift
 ```
