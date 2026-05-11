@@ -1,8 +1,24 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Ada build artifacts
+*.o
+*.ali
+*.ads~*
+*.adb~*
 
-# Model files (assuming these are generated/intermediate files)
-model_*.py
+# Dependencies
+.gpr/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
