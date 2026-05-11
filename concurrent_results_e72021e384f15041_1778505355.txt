@@ -1,0 +1,20 @@
+============================================
+RESULTADOS DA EXECUÇÃO CONCORRENTE EM ELIXIR
+============================================
+
+Data: 2026-05-11T13:15:55.165336Z
+Número de processos: 5
+
+--------------------------------------------
+DETALHES DOS PROCESSOS:
+--------------------------------------------
+
+Processo 1: Resultado do cálculo: 1² * random = 65 [completed]
+Processo 2: Resultado do cálculo: 2² * random = 44 [completed]
+Processo 3: Resultado do cálculo: 3² * random = 90 [completed]
+Processo 4: Resultado do cálculo: 4² * random = 1360 [completed]
+Processo 5: Resultado do cálculo: 5² * random = 275 [completed]
+
+--------------------------------------------
+FIM DO RELATÓRIO
+--------------------------------------------
