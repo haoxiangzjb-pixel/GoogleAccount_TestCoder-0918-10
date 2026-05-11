@@ -1,29 +1,21 @@
-# Dart/Flutter build outputs
-.dart_tool/
-.packages
-.pub/
-build/
-coverage/
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Environment variables
+# Dependencies
+.venv/
+venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# IDE specific
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Dependencies cache
-pubspec.lock
+```
