@@ -1,5 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-```
+Nothing should be ignored based on the provided file changes. The only added file is `filter_evens.js`, which is a source code file and should not be ignored.
