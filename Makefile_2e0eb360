@@ -1,0 +1,23 @@
+# Makefile for C++ Project
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+TARGET = main
+SRCS = $(wildcard *.cpp)
+OBJS = $(SRCS:.cpp=.o)
+
+.PHONY: build test clean
+
+build: $(TARGET)
+
+$(TARGET): $(OBJS)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+test: $(TARGET)
+	./$(TARGET) --test || ./$(TARGET)
+
+clean:
+	rm -f $(OBJS) $(TARGET)

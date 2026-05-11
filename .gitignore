@@ -1,10 +1,4 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
+# Temporary Makefiles
+Makefile.*
 ```
