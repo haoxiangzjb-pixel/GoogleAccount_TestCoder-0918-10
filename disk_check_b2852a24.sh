@@ -1,0 +1,17 @@
+#!/bin/bash
+
+# Disk usage check script
+# Alerts if disk usage exceeds 80%
+
+THRESHOLD=80
+
+# Get the root filesystem usage percentage (remove % sign)
+USAGE=$(df / | tail -1 | awk '{print $5}' | tr -d '%')
+
+if [ "$USAGE" -gt "$THRESHOLD" ]; then
+    echo "ALERT: Disk usage is at ${USAGE}%, which exceeds the ${THRESHOLD}% threshold!"
+    exit 1
+else
+    echo "OK: Disk usage is at ${USAGE}%, within acceptable limits."
+    exit 0
+fi
