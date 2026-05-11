@@ -1,7 +1,4 @@
 ```
-# Compiled files
-*.class
-
-# Test files (generated)
-*Test_*.java
+# Configuration files
+*.toml
 ```

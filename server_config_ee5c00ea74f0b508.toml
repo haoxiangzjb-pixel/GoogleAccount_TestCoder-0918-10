@@ -1,0 +1,13 @@
+[server]
+host = "localhost"
+port = 8080
+name = "MiServidor"
+
+[server.database]
+driver = "postgres"
+connection_string = "postgresql://user:pass@localhost:5432/dbname"
+max_connections = 100
+
+[server.logging]
+level = "info"
+file = "/var/log/server.log"
