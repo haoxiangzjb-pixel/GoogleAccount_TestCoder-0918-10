@@ -1,63 +1,52 @@
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.RData
-*.Rds
-*.rds
-*.Rout
-*.Rout.fail
-*.Rapp.history
-*.Rbuildignore
-*.Renviron
-*.Rprofile
-*.Rinstignore
-*.Rproj
-*.Rproj~
-*.Rproj.user/
-*.Rhistory
-*.RData
-*.Rds
-*.rds
-*.Rout
-*.Rout.fail
-*.Rapp.history
-*.Rbuildignore
-*.Renviron
-*.Rprofile
-*.Rinstignore
-*.Rproj
-*.Rproj~
-*.Rproj.user/
-.DS_Store
-Thumbs.db
-*.tmp
-*.log
-*.swp
-*.swo
-node_modules/
-venv/
-.venv/
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 dist/
 build/
 target/
-.gradle/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 .mypy_cache/
 .pytest_cache/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -80,6 +69,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-.env
-.env.local
-*.env.*
