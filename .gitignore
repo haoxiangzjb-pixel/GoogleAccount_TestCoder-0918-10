@@ -1,8 +1,38 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+target/
 
-# Model files (assuming these are generated/intermediate files)
-model_*.py
+# Dependencies
+Cargo.lock
+**/vendor/
+**/deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/target/
+Cargo.lock
+**/vendor/
+**/deps/
 ```
