@@ -1,5 +1,56 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.o
+*.obj
+*.out
+*.annot
+*.spot
+*.spit
+*.cmt
+*.cmti
+*.merlin
+*.pp.ml
+*.pp.mli
+
+# Dependencies
+.opam/
+_dune/
+esy.lock/
+
+# Build directories
+_build/
+dist/
+lib/
+bin/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage
+_coverage/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OCaml specific
+*.native
+*.byte
+dune-project
+dune-workspace
 ```
