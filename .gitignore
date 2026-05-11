@@ -1,7 +1,49 @@
-```typescript
-// User-specific TypeScript files (if they contain sensitive information)
-*.ts
+```
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
+*.o
+*.dylib
+*.framework
+*.app
+*.ipa
+*.dSYM/
 
-// However, since these appear to be legitimate source files, and no build artifacts or dependencies are present,
-// the optimal .gitignore for this change set would be empty.
+# Xcode-specific files
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdata/
+*.xccheckout
+*.playground/
+!*.xcodeproj/project.pbxproj
+!*.xcworkspace/contents.xcworkspacedata
+
+# Build directories
+build/
+DerivedData/
+.debug/
+.release/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+Pods/
+Carthage/
 ```
