@@ -1,0 +1,63 @@
+syntax = "proto3";
+
+package pedido;
+
+// Mensaje que representa un pedido
+message Pedido {
+  // Identificador único del pedido
+  string id = 1;
+  
+  // Información del cliente
+  message Cliente {
+    string nombre = 1;
+    string email = 2;
+    string telefono = 3;
+  }
+  
+  // Información de un producto en el pedido
+  message Producto {
+    string id_producto = 1;
+    string nombre = 2;
+    int32 cantidad = 3;
+    double precio_unitario = 4;
+  }
+  
+  // Dirección de envío
+  message Direccion {
+    string calle = 1;
+    string ciudad = 2;
+    string estado = 3;
+    string codigo_postal = 4;
+    string pais = 5;
+  }
+  
+  // Campo del cliente
+  Cliente cliente = 2;
+  
+  // Lista de productos en el pedido
+  repeated Producto productos = 3;
+  
+  // Dirección de envío
+  Direccion direccion_envio = 4;
+  
+  // Fecha del pedido (timestamp en formato string ISO 8601)
+  string fecha_pedido = 5;
+  
+  // Estado del pedido
+  enum Estado {
+    ESTADO_DESCONOCIDO = 0;
+    PENDIENTE = 1;
+    PROCESANDO = 2;
+    ENVIADO = 3;
+    ENTREGADO = 4;
+    CANCELADO = 5;
+  }
+  
+  Estado estado = 6;
+  
+  // Total del pedido
+  double total = 7;
+  
+  // Notas adicionales
+  string notas = 8;
+}
