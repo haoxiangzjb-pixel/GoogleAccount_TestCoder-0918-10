@@ -1,17 +1,62 @@
 ```
-# Executables
-server_*
+# Terraform files
+*.tf
 
-# Logs and temp files
-*.log
+# Backup and temporary files
+*.backup
 *.tmp
+*.swp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment specific
 .env
 .env.local
 .env.*
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build directories
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# Node
+node_modules/
+
+# Gradle
+.gradle/
+build/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# MyPy cache
+.mypy_cache/
+# Pytest cache
+.pytest_cache/
 ```
