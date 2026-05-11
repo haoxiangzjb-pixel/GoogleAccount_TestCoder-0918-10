@@ -1,48 +1,40 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.bc
+*.o
+*.obj
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Dependencies
+Packages/
+.build/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.suo
-*.ntvs*
-*.njsproj.njsproj
-*.sln.dotsettings
+*.swp
+*.swo
 
-# OS generated files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# macOS
 .DS_Store
+
+# Windows
 Thumbs.db
-
-# Build outputs
-dist/
-build/
-*.egg-info/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
 ```
