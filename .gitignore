@@ -1,39 +1,27 @@
-# Dart-specific ignores
-.dart_tool/
-.packages
-*.dart.js
-*.part.js
-*.g.dart
-*.freezed.dart
-*.config.dart
+```
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
 
-# Build outputs
-build/
-bin/
+# Dependencies
+.nimble/
+nimcache/
 
-# IDE files
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-*.env.*
-
-# Temp files
-*.tmp
-*.temp
-
-# Coverage
-coverage/
-
-# macOS
-.DS_Store
-
-# Windows
-Thumbs.db
+.env.*
+```
