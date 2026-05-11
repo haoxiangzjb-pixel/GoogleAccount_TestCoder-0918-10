@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package pedidos;
+
+// Mensaje que representa un pedido
+message Pedido {
+  string id = 1;
+  string cliente = 2;
+  repeated Producto productos = 3;
+  double total = 4;
+  Estado estado = 5;
+  int64 fecha_creacion = 6;
+}
+
+// Mensaje que representa un producto dentro del pedido
+message Producto {
+  string sku = 1;
+  string nombre = 2;
+  int32 cantidad = 3;
+  double precio_unitario = 4;
+}
+
+// Enumeración de estados posibles del pedido
+enum Estado {
+  ESTADO_PENDIENTE = 0;
+  ESTADO_PROCESANDO = 1;
+  ESTADO_ENVIADO = 2;
+  ESTADO_ENTREGADO = 3;
+  ESTADO_CANCELADO = 4;
+}
