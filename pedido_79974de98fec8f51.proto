@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package pedidos;
+
+// Enumeración para el estado del pedido
+enum EstadoPedido {
+  ESTADO_PEDIDO_NO_DEFINIDO = 0;
+  PENDIENTE = 1;
+  PROCESANDO = 2;
+  ENVIADO = 3;
+  ENTREGADO = 4;
+  CANCELADO = 5;
+}
+
+// Mensaje para la dirección
+message Direccion {
+  string calle = 1;
+  string numero = 2;
+  string ciudad = 3;
+  string estado_provincia = 4;
+  string codigo_postal = 5;
+  string pais = 6;
+}
+
+// Mensaje para el cliente
+message Cliente {
+  int32 id_cliente = 1;
+  string nombre = 2;
+  string email = 3;
+  string telefono = 4;
+  Direccion direccion_envio = 5;
+}
+
+// Mensaje para un producto en el pedido
+message Producto {
+  int32 id_producto = 1;
+  string nombre = 2;
+  string descripcion = 3;
+  int32 cantidad = 4;
+  double precio_unitario = 5;
+}
+
+// Mensaje principal para el pedido
+message Pedido {
+  int32 id_pedido = 1;
+  Cliente cliente = 2;
+  repeated Producto productos = 3;
+  double total = 4;
+  EstadoPedido estado = 5;
+  int64 fecha_creacion = 6;  // Timestamp en formato Unix
+  string notas = 7;
+}
