@@ -1,38 +1,43 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temporary and backup files
+# Dependencies
+target/
+**/target/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# IDE specific
+# Editors
 .vscode/
 .idea/
 
-# Python cache
-*.pyo
-*.pyd
-.Python
-*.so
+# Environment
+.env
+.env.local
+.env.*
 
-# Build artifacts
-dist/
-build/
-*.egg-info/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Rust-specific
+Cargo.lock
+**/Cargo.lock
 ```
