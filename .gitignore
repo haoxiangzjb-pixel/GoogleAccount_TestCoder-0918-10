@@ -1,39 +1,8 @@
-# Dart-specific ignores
-.dart_tool/
-.packages
-*.dart.js
-*.part.js
-*.g.dart
-*.freezed.dart
-*.config.dart
-
-# Build outputs
-build/
-bin/
-
-# IDE files
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Temp files
+```
+# Temporary files
 *.tmp
-*.temp
 
-# Coverage
-coverage/
-
-# macOS
-.DS_Store
-
-# Windows
-Thumbs.db
+# Shell script backups
+*_e53b5cb4.sh
+*_c59a3645.sh
+```
